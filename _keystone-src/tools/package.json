@@ -1,0 +1,13 @@
+{
+  "name": "keystone-site-tools",
+  "private": true,
+  "type": "module",
+  "description": "Static-site generator for the Keystone Loader site. Run `npm install && node build.mjs` from this folder; output goes to ../../keystone.",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "highlight.js": "^11.11.1",
+    "marked": "^18.0.0"
+  }
+}
