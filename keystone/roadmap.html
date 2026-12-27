@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Roadmap · Keystone</title>
-<meta name="description" content="The Keystone roadmap as one card per feature, grouped by release stage: released, next release, in testing (The API update, not released), planned and later.">
+<meta name="description" content="The Keystone roadmap as one card per feature, grouped by release stage: released (including The API Update, v0.1.0-alpha.2), next release (The Compatibility Update), planned and later.">
 <meta name="theme-color" content="#0b0d11" id="theme-color">
 <link rel="canonical" href="https://oscarletics.github.io/keystone/roadmap.html">
 <link rel="icon" href="assets/brand/favicon.ico" sizes="any">
@@ -13,12 +13,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Keystone">
 <meta property="og:title" content="Roadmap · Keystone">
-<meta property="og:description" content="The Keystone roadmap as one card per feature, grouped by release stage: released, next release, in testing (The API update, not released), planned and later.">
+<meta property="og:description" content="The Keystone roadmap as one card per feature, grouped by release stage: released (including The API Update, v0.1.0-alpha.2), next release (The Compatibility Update), planned and later.">
 <meta property="og:url" content="https://oscarletics.github.io/keystone/roadmap.html">
 <meta property="og:image" content="https://oscarletics.github.io/keystone/assets/brand/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Roadmap · Keystone">
-<meta name="twitter:description" content="The Keystone roadmap as one card per feature, grouped by release stage: released, next release, in testing (The API update, not released), planned and later.">
+<meta name="twitter:description" content="The Keystone roadmap as one card per feature, grouped by release stage: released (including The API Update, v0.1.0-alpha.2), next release (The Compatibility Update), planned and later.">
 <meta name="twitter:image" content="https://oscarletics.github.io/keystone/assets/brand/og-image.png">
 <script>(function(){try{var t=localStorage.getItem('ks-theme');if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.getElementById('theme-color')||document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='light'?'#faf6f1':'#0b0d11');}catch(e){document.documentElement.setAttribute('data-theme','dark');}document.documentElement.classList.add('js');})();</script>
 <link rel="stylesheet" href="assets/css/site.css">
@@ -37,18 +37,18 @@
   </div>
 </header>
 <main id="main">
-<section class="phead"><div class="hero-bg"><div class="grid-px"></div></div><div class="wrap"><span class="kicker">Roadmap</span><h1>What’s <span class="grad">shipped</span>, what’s next</h1><p>One card per feature, grouped by release stage. Released work is in the public alpha; everything else is marked as not released or planned.</p></div></section><section class="s rm-top" id="stages"><div class="wrap">
+<section class="phead"><div class="hero-bg"><div class="grid-px"></div></div><div class="wrap"><span class="kicker">Roadmap</span><h1>What’s <span class="grad">shipped</span>, what’s next</h1><p>One card per feature, grouped by release stage. Released work is in the public alphas, up to v0.1.0-alpha.2; everything else is planned.</p></div></section><section class="s rm-top" id="stages"><div class="wrap">
   <div class="rm-legend reveal" role="group" aria-label="Roadmap legend: release stages">
     <p class="rm-legend-title">Legend <span>Each colour is a release stage. Every card also names its stage in text, so colour is never the only cue.</span></p>
-    <ul><li><a class="rm-key s-released" href="#released"><span class="rm-badge" aria-hidden="true"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></span><span class="rm-key-t"><b>Released</b><small>8 features</small></span></a></li><li><a class="rm-key s-next" href="#next"><span class="rm-badge" aria-hidden="true"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg></span><span class="rm-key-t"><b>Next release</b><small>2 features</small></span></a></li><li><a class="rm-key s-testing" href="#testing"><span class="rm-badge" aria-hidden="true"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg></span><span class="rm-key-t"><b>In testing</b><small>13 features</small></span></a></li><li><a class="rm-key s-planned" href="#planned"><span class="rm-badge" aria-hidden="true"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></svg></span><span class="rm-key-t"><b>Planned</b><small>10 features</small></span></a></li><li><a class="rm-key s-later" href="#later"><span class="rm-badge" aria-hidden="true"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></span><span class="rm-key-t"><b>Later and ideas</b><small>6 features</small></span></a></li></ul>
+    <ul><li><a class="rm-key s-released" href="#released"><span class="rm-badge" aria-hidden="true"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></span><span class="rm-key-t"><b>Released</b><small>25 features</small></span></a></li><li><a class="rm-key s-next" href="#next"><span class="rm-badge" aria-hidden="true"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg></span><span class="rm-key-t"><b>Next release</b><small>4 features</small></span></a></li><li><a class="rm-key s-planned" href="#planned"><span class="rm-badge" aria-hidden="true"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></svg></span><span class="rm-key-t"><b>Planned</b><small>7 features</small></span></a></li><li><a class="rm-key s-later" href="#later"><span class="rm-badge" aria-hidden="true"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></span><span class="rm-key-t"><b>Later and ideas</b><small>6 features</small></span></a></li></ul>
   </div>
-  <div class="callout info"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><p><strong>The API update is not released.</strong> Its cards sit under <a href="#testing">In testing</a>: they live on the <code>batch/api-expansion</code> branch, the public alpha “The API update” is not out, and the merge to <code>main</code> is on hold. Current status of every item comes from the repo’s <a href="docs/roadmap-full.html">roadmap document</a> (39 features below).</p></div>
+  <div class="callout info"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><p><strong>The API update is released</strong> in <a href="https://github.com/Oscarletics/Keystone-Loader/releases/tag/v0.1.0-alpha.2" rel="noopener">v0.1.0-alpha.2</a> (20 Dec 2026), together with the Keystone Settings screen and opt-in local crash reports; its cards sit under <a href="#released">Released</a>. The next release is planned to be <a href="#next">The Compatibility Update</a> (v0.1.0-alpha.3). Current status of every item comes from the repo’s <a href="docs/roadmap-full.html">roadmap document</a> (42 features below).</p></div>
 </div></section><section class="rm-stage s-released" id="released" aria-labelledby="released-h">
   <div class="wrap">
     <header class="rm-head">
       <span class="rm-badge" aria-hidden="true"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></span>
-      <div class="rm-title"><h2 id="released-h">Released <span class="rm-count">8 features</span></h2><p>Shipped in the public alpha and attached to the GitHub release.</p></div>
-      <span class="rm-when">v0.1.0-alpha.1 · 29 Nov 2026</span>
+      <div class="rm-title"><h2 id="released-h">Released <span class="rm-count">25 features</span></h2><p>Shipped in the public alphas: v0.1.0-alpha.1 (29 Nov 2026) and <a href="https://github.com/Oscarletics/Keystone-Loader/releases/tag/v0.1.0-alpha.2" rel="noopener">v0.1.0-alpha.2, "The API Update"</a> (20 Dec 2026).</p></div>
+      <span class="rm-when">Up to v0.1.0-alpha.2 · 20 Dec 2026</span>
     </header>
     <ul class="rm-grid">
     <li class="rm-card" id="api-design">
@@ -91,6 +91,91 @@
       <p>NeoForge 1.21.1 mods pass probes and real-input QA; Sodium works via its Fabric build; basic Forge on 1.20.1.</p>
       <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Phase 5</span><span class="visually-hidden"> Stage: Released.</span><a class="rm-link" href="docs/players.html#known-caveats">Known caveats <svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
     </li>
+    <li class="rm-card" id="native-26-12">
+      <h3>Native Keystone on 26.1–26.2</h3>
+      <p>Java and Python mods run on 26.1, 26.1.1, 26.1.2 and 26.2, client and server. Converted mods are refused with a message.</p>
+      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>alpha.2</span><span class="visually-hidden"> Stage: Released.</span><a class="rm-link" href="docs/versions-26x.html">26.x notes <svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+    </li>
+    <li class="rm-card" id="packages-26-12">
+      <h3>Installer and packages for 26.1–26.2</h3>
+      <p>The installer, Prism zips and server zips cover all five 26.x versions; shipped with alpha.2 for all nine versions.</p>
+      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>alpha.2</span><span class="visually-hidden"> Stage: Released.</span><a class="rm-link" href="downloads.html">Downloads <svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+    </li>
+    <li class="rm-card" id="api-events">
+      <h3>Events and interactions</h3>
+      <p>Use item, block and entity interact, damage, death, chat, craft, client tick and chunk load/unload.</p>
+      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Stage 1</span><span class="visually-hidden"> Stage: Released.</span><a class="rm-link" href="docs/api.html#events">Events <svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+    </li>
+    <li class="rm-card" id="api-blockentities">
+      <h3>Block entities and block states</h3>
+      <p>Ticking block entities, block properties, <code>onUse</code> and sneak-use handling.</p>
+      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Stage 1</span><span class="visually-hidden"> Stage: Released.</span><a class="rm-link" href="docs/api.html">API <svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+    </li>
+    <li class="rm-card" id="api-gui">
+      <h3>Menus, screens and HUD</h3>
+      <p>Container menus, simple screens and HUD overlays from a mod, on every version.</p>
+      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Stage 2</span><span class="visually-hidden"> Stage: Released.</span><a class="rm-link" href="docs/api.html#menus-screens-and-hud">Menus and HUD <svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+    </li>
+    <li class="rm-card" id="api-items">
+      <h3>Tools, armour, sounds, particles, keys</h3>
+      <p>Tool and armour tiers, sound events, custom particles, mob effects and Controls-menu key bindings.</p>
+      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Stage 3</span><span class="visually-hidden"> Stage: Released.</span><a class="rm-link" href="docs/api.html#tools-armour-sounds-particles-effects-and-keys">Tools and more <svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+    </li>
+    <li class="rm-card" id="api-entities">
+      <h3>Custom entities and AI</h3>
+      <p>Mobs with spawn eggs, simple AI goals, custom models, thrown projectiles and biome spawns.</p>
+      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Stage 4</span><span class="visually-hidden"> Stage: Released.</span><a class="rm-link" href="docs/api.html">API <svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+    </li>
+    <li class="rm-card" id="api-config">
+      <h3>Saved data, config screen and sync</h3>
+      <p>Persistent data on worlds, players, entities and block entities; an in-game config screen with server sync.</p>
+      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Stage 5</span><span class="visually-hidden"> Stage: Released.</span><a class="rm-link" href="docs/api.html#config-files-the-config-screen-and-server-sync">Config <svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+    </li>
+    <li class="rm-card" id="api-data">
+      <h3>Recipes, tags, loot and advancements</h3>
+      <p>Shaped, shapeless, cooking and stonecutting recipes, tags, loot tables and injections, advancements.</p>
+      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Stage 6</span><span class="visually-hidden"> Stage: Released.</span><a class="rm-link" href="docs/api.html#data-worldgen-enchantments-rendering-and-other-mods-stage-6">Stage 6 API <svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+    </li>
+    <li class="rm-card" id="api-worldgen">
+      <h3>Worldgen and biome changes</h3>
+      <p>Ore veins, flower patches, features, spawn changes and <code>Worldgen.place</code>, which loads the chunks it needs.</p>
+      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Stage 6</span><span class="visually-hidden"> Stage: Released.</span></div>
+    </li>
+    <li class="rm-card" id="api-enchant">
+      <h3>Enchantments</h3>
+      <p>Data-driven on 1.21.1 and 26.x, exact weights on 1.20.1; Keystone tools are enchantable and <code>canApply</code> checks a stack.</p>
+      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Stage 6</span><span class="visually-hidden"> Stage: Released.</span></div>
+    </li>
+    <li class="rm-card" id="api-render">
+      <h3>Rendering hooks</h3>
+      <p>Block-entity and entity render hooks, item properties, tints and render layers.</p>
+      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Stage 6</span><span class="visually-hidden"> Stage: Released.</span></div>
+    </li>
+    <li class="rm-card" id="api-crossmod">
+      <h3>Cross-mod hooks</h3>
+      <p><code>Mods.provide</code> / <code>call</code> and queued messages between mods.</p>
+      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Stage 6</span><span class="visually-hidden"> Stage: Released.</span></div>
+    </li>
+    <li class="rm-card" id="starloom">
+      <h3>Starloom showcase</h3>
+      <p>One small mod, in Java and in Python, that uses all of the Stage 1–6 APIs together.</p>
+      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Example</span><span class="visually-hidden"> Stage: Released.</span><a class="rm-link" href="https://github.com/Oscarletics/Keystone-Loader/tree/main/examples/starloom" rel="noopener">Source <svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+    </li>
+    <li class="rm-card" id="python-parity">
+      <h3>Python parity</h3>
+      <p>The same API surface through the <code>keystone</code> Python package, plus installer flags for the Python examples.</p>
+      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Stage 1–6</span><span class="visually-hidden"> Stage: Released.</span><a class="rm-link" href="docs/python-mods.html">Python mods <svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+    </li>
+    <li class="rm-card" id="settings">
+      <h3>Keystone settings screen</h3>
+      <p>An in-game page (Mods &gt; Keystone Settings) with Privacy &amp; Diagnostics, Compatibility Cache and Mods &amp; Info tabs.</p>
+      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>alpha.2</span><span class="visually-hidden"> Stage: Released.</span><a class="rm-link" href="docs/players.html#keystone-settings">Keystone Settings <svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+    </li>
+    <li class="rm-card" id="local-crash">
+      <h3>Local crash reports</h3>
+      <p>Opt-in reports saved on your computer, with an export button; nothing is uploaded.</p>
+      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>alpha.2</span><span class="visually-hidden"> Stage: Released.</span><a class="rm-link" href="docs/players.html#troubleshooting-and-crash-reports">Crash reports <svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+    </li>
     </ul>
   </div>
 </section>
@@ -98,95 +183,29 @@
   <div class="wrap">
     <header class="rm-head">
       <span class="rm-badge" aria-hidden="true"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg></span>
-      <div class="rm-title"><h2 id="next-h">Next release <span class="rm-count">2 features</span></h2><p>Already on <code>main</code> and built from source; it is not in a tagged release yet.</p></div>
-      <span class="rm-when">On main, not tagged yet</span>
+      <div class="rm-title"><h2 id="next-h">Next release: The Compatibility Update <span class="rm-count">4 features</span></h2><p>What the next alpha is planned to focus on. Plans can change before it ships.</p></div>
+      <span class="rm-when">Planned for v0.1.0-alpha.3</span>
     </header>
     <ul class="rm-grid">
-    <li class="rm-card" id="native-26-12">
-      <h3>Native Keystone on 26.1–26.2</h3>
-      <p>Java and Python mods run on 26.1, 26.1.1, 26.1.2 and 26.2, client and server. Converted mods are refused with a message.</p>
-      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>main</span><span class="visually-hidden"> Stage: Next release.</span><a class="rm-link" href="docs/versions-26x.html">26.x notes <svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+    <li class="rm-card" id="compat-26x">
+      <h3>Fuller Fabric and NeoForge support on 26.x</h3>
+      <p>Work towards converted Fabric and NeoForge mods running on more of the 26 line (26.1, 26.1.1, 26.1.2, 26.2, 26.4 and 26.4.1), where they are refused with a message today, and closing remaining shim gaps.</p>
+      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Planned</span><span class="visually-hidden"> Stage: Next release: The Compatibility Update.</span><a class="rm-link" href="docs/versions-26x.html">26.x notes <svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
     </li>
-    <li class="rm-card" id="packages-26-12">
-      <h3>Installer and packages for 26.1–26.2</h3>
-      <p>The installer, Prism zips and server zips cover all five 26.x versions; they are not attached to alpha.1.</p>
-      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>main</span><span class="visually-hidden"> Stage: Next release.</span><a class="rm-link" href="downloads.html">Downloads <svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+    <li class="rm-card" id="universal-python">
+      <h3>Universal Python Prism packs</h3>
+      <p>One Prism pack per Minecraft version with Python support included, instead of separate standard and Python packs, plus a toggle in Keystone Settings to turn Python support off.</p>
+      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Planned</span><span class="visually-hidden"> Stage: Next release: The Compatibility Update.</span><a class="rm-link" href="docs/python-mods.html">Python mods <svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
     </li>
-    </ul>
-  </div>
-</section>
-<section class="rm-stage s-testing" id="testing" aria-labelledby="testing-h">
-  <div class="wrap">
-    <header class="rm-head">
-      <span class="rm-badge" aria-hidden="true"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg></span>
-      <div class="rm-title"><h2 id="testing-h">In testing: The API update <span class="rm-count">13 features</span></h2><p>Stages 1–6 of the API expansion pass the server and client smokes on all seven versions. They are <b>not released</b>: the public alpha “The API update” is not out and the merge to <code>main</code> is on hold.</p></div>
-      <span class="rm-when">Not released · on batch/api-expansion</span>
-    </header>
-    <ul class="rm-grid">
-    <li class="rm-card" id="api-events">
-      <h3>Events and interactions</h3>
-      <p>Use item, block and entity interact, damage, death, chat, craft, client tick and chunk load/unload.</p>
-      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Stage 1</span><span class="visually-hidden"> Stage: In testing: The API update.</span><a class="rm-link" href="docs/api.html#events">Events <svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+    <li class="rm-card" id="isolation">
+      <h3>Mod failure isolation</h3>
+      <p>One broken mod is skipped or switched off while the game keeps running.</p>
+      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Planned</span><span class="visually-hidden"> Stage: Next release: The Compatibility Update.</span></div>
     </li>
-    <li class="rm-card" id="api-blockentities">
-      <h3>Block entities and block states</h3>
-      <p>Ticking block entities, block properties, <code>onUse</code> and sneak-use handling.</p>
-      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Stage 1</span><span class="visually-hidden"> Stage: In testing: The API update.</span><a class="rm-link" href="docs/api.html">API <svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
-    </li>
-    <li class="rm-card" id="api-gui">
-      <h3>Menus, screens and HUD</h3>
-      <p>Container menus, simple screens and HUD overlays from a mod, on every version.</p>
-      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Stage 2</span><span class="visually-hidden"> Stage: In testing: The API update.</span><a class="rm-link" href="docs/api.html#menus-screens-and-hud">Menus and HUD <svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
-    </li>
-    <li class="rm-card" id="api-items">
-      <h3>Tools, armour, sounds, particles, keys</h3>
-      <p>Tool and armour tiers, sound events, custom particles, mob effects and Controls-menu key bindings.</p>
-      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Stage 3</span><span class="visually-hidden"> Stage: In testing: The API update.</span><a class="rm-link" href="docs/api.html#tools-armour-sounds-particles-effects-and-keys">Tools and more <svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
-    </li>
-    <li class="rm-card" id="api-entities">
-      <h3>Custom entities and AI</h3>
-      <p>Mobs with spawn eggs, simple AI goals, custom models, thrown projectiles and biome spawns.</p>
-      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Stage 4</span><span class="visually-hidden"> Stage: In testing: The API update.</span><a class="rm-link" href="docs/api.html">API <svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
-    </li>
-    <li class="rm-card" id="api-config">
-      <h3>Saved data, config screen and sync</h3>
-      <p>Persistent data on worlds, players, entities and block entities; an in-game config screen with server sync.</p>
-      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Stage 5</span><span class="visually-hidden"> Stage: In testing: The API update.</span><a class="rm-link" href="docs/api.html#config-files-the-config-screen-and-server-sync">Config <svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
-    </li>
-    <li class="rm-card" id="api-data">
-      <h3>Recipes, tags, loot and advancements</h3>
-      <p>Shaped, shapeless, cooking and stonecutting recipes, tags, loot tables and injections, advancements.</p>
-      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Stage 6</span><span class="visually-hidden"> Stage: In testing: The API update.</span><a class="rm-link" href="docs/api.html#data-worldgen-enchantments-rendering-and-other-mods-stage-6">Stage 6 API <svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
-    </li>
-    <li class="rm-card" id="api-worldgen">
-      <h3>Worldgen and biome changes</h3>
-      <p>Ore veins, flower patches, features, spawn changes and <code>Worldgen.place</code>, which loads the chunks it needs.</p>
-      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Stage 6</span><span class="visually-hidden"> Stage: In testing: The API update.</span></div>
-    </li>
-    <li class="rm-card" id="api-enchant">
-      <h3>Enchantments</h3>
-      <p>Data-driven on 1.21.1 and 26.x, exact weights on 1.20.1; Keystone tools are enchantable and <code>canApply</code> checks a stack.</p>
-      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Stage 6</span><span class="visually-hidden"> Stage: In testing: The API update.</span></div>
-    </li>
-    <li class="rm-card" id="api-render">
-      <h3>Rendering hooks</h3>
-      <p>Block-entity and entity render hooks, item properties, tints and render layers.</p>
-      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Stage 6</span><span class="visually-hidden"> Stage: In testing: The API update.</span></div>
-    </li>
-    <li class="rm-card" id="api-crossmod">
-      <h3>Cross-mod hooks</h3>
-      <p><code>Mods.provide</code> / <code>call</code> and queued messages between mods.</p>
-      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Stage 6</span><span class="visually-hidden"> Stage: In testing: The API update.</span></div>
-    </li>
-    <li class="rm-card" id="starloom">
-      <h3>Starloom showcase</h3>
-      <p>One small mod, in Java and in Python, that uses all of the Stage 1–6 APIs together.</p>
-      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Example</span><span class="visually-hidden"> Stage: In testing: The API update.</span><a class="rm-link" href="https://github.com/Oscarletics/Keystone-Loader/tree/batch/api-expansion/examples/starloom" rel="noopener">Source <svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
-    </li>
-    <li class="rm-card" id="python-parity">
-      <h3>Python parity</h3>
-      <p>The same API surface through the <code>keystone</code> Python package, plus installer flags for the Python examples.</p>
-      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Stage 1–6</span><span class="visually-hidden"> Stage: In testing: The API update.</span><a class="rm-link" href="docs/python-mods.html">Python mods <svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+    <li class="rm-card" id="installer-refresh">
+      <h3>Refreshed native installer</h3>
+      <p>A refreshed installer that fits the new Keystone look, planned as a native Rust app for Windows alongside the universal jar.</p>
+      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Planned</span><span class="visually-hidden"> Stage: Next release: The Compatibility Update.</span><a class="rm-link" href="downloads.html">Downloads <svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
     </li>
     </ul>
   </div>
@@ -195,25 +214,10 @@
   <div class="wrap">
     <header class="rm-head">
       <span class="rm-badge" aria-hidden="true"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></svg></span>
-      <div class="rm-title"><h2 id="planned-h">Planned <span class="rm-count">10 features</span></h2><p>Written down in the roadmap, not built yet.</p></div>
+      <div class="rm-title"><h2 id="planned-h">Planned <span class="rm-count">7 features</span></h2><p>Written down in the roadmap, not built yet.</p></div>
       <span class="rm-when">Alpha, then beta</span>
     </header>
     <ul class="rm-grid">
-    <li class="rm-card" id="isolation">
-      <h3>Mod failure isolation</h3>
-      <p>One broken mod is skipped or switched off while the game keeps running.</p>
-      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Alpha</span><span class="visually-hidden"> Stage: Planned.</span></div>
-    </li>
-    <li class="rm-card" id="settings">
-      <h3>Keystone settings screen</h3>
-      <p>One in-game page for privacy, mods, the compatibility cache, updates and diagnostics.</p>
-      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Alpha</span><span class="visually-hidden"> Stage: Planned.</span></div>
-    </li>
-    <li class="rm-card" id="local-crash">
-      <h3>Local crash reports</h3>
-      <p>Opt-in reports with an export button; nothing is uploaded.</p>
-      <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Alpha</span><span class="visually-hidden"> Stage: Planned.</span></div>
-    </li>
     <li class="rm-card" id="api-docs">
       <h3>API docs for outside developers</h3>
       <p>Guides and javadoc good enough to write a mod without help.</p>
@@ -266,8 +270,8 @@
       <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Phase 6</span><span class="visually-hidden"> Stage: Later and ideas.</span></div>
     </li>
     <li class="rm-card" id="compat-26-12">
-      <h3>Fabric and NeoForge on 26.1–26.2</h3>
-      <p>Compatibility is 26.3 only for now; converted mods are refused with a message elsewhere.</p>
+      <h3>Fabric and NeoForge across the 26 line</h3>
+      <p>Compatibility on 26.x beyond 26.3 is planned to start with the Compatibility Update (see Next release).</p>
       <div class="rm-foot"><span class="rm-tag"><span class="rm-ico" aria-hidden="true"></span>Idea</span><span class="visually-hidden"> Stage: Later and ideas.</span></div>
     </li>
     <li class="rm-card" id="py-extras">
@@ -295,7 +299,7 @@
 </section><section class="s alt" id="gates"><div class="wrap">
   <div class="head reveal "><span class="kicker ">How stages are defined</span><h2 class="title">What alpha, beta and 1.0 <span class="grad">require</span></h2><p class="sub">Release stages are defined by what a player or mod developer can rely on, not only by how much exists.</p></div>
   <div class="rm-gates">
-    <article class="rm-gate reveal"><h3>Alpha <small>v0.1.0-alpha.N</small></h3><p>Started with alpha.1 (29 Nov 2026) once Fabric and NeoForge content mods worked on the 26.3 client and server.</p><ul class="checks"><li>Farmer’s Delight and Sodium (Fabric build) work pretty well, with known caveats</li><li>Project Tester passed the 26.3 work with real-input QA</li><li>Still open: failure isolation, settings screen, local crash reports</li></ul></article>
+    <article class="rm-gate reveal"><h3>Alpha <small>v0.1.0-alpha.N</small></h3><p>Started with alpha.1 (29 Nov 2026) once Fabric and NeoForge content mods worked on the 26.3 client and server.</p><ul class="checks"><li>Farmer’s Delight and Sodium (Fabric build) work pretty well, with known caveats</li><li>Project Tester passed the 26.3 work with real-input QA</li><li>Shipped since: the settings screen and local crash reports (alpha.2). Still open: failure isolation</li></ul></article>
     <article class="rm-gate reveal" style="--rd:.08s"><h3>Beta <small>v0.N.0-beta.N</small></h3><p>Starts when all four hold.</p><ul class="checks"><li>The versions most people play, plus new releases soon after they ship</li><li>A frozen API, with complete guides and javadoc</li><li>Most ordinary NeoForge and Fabric content mods work</li><li>No known crashes or data-loss bugs in the tested set</li></ul></article>
     <article class="rm-gate reveal" style="--rd:.16s"><h3>Release <small>v1.0.0</small></h3><p>On top of the beta criteria.</p><ul class="checks"><li>Small and medium mods work without changes; very large ones are ported</li><li>Fast adapters for new Minecraft releases</li><li>1.18, 1.16 and possibly 1.12.2 added</li><li>Failure isolation, blocklist and telemetry running; releases signed</li></ul></article>
   </div>
@@ -323,7 +327,7 @@
     </div>
     <div class="legal">
       <p>Keystone is licensed under the GNU LGPL v3.0. Developed by Oscar (Oscarletics) with Grok Bot. Minecraft is not affiliated with this project; Keystone never redistributes Minecraft code, mappings or third-party mods.</p>
-      <p>Content from the Keystone repository docs (v0.1.0-alpha.1, 29 Nov 2026)</p>
+      <p>Content from the Keystone repository docs (v0.1.0-alpha.2, 20 Dec 2026)</p>
     </div>
   </div>
 </footer>

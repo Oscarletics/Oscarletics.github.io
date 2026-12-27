@@ -926,3 +926,28 @@ section.s.rm-top{padding:44px 0 4px}
 .rm-home small{font:500 12px/1.3 var(--mono);color:var(--st-ink)}
 @media (max-width:1000px){.rm-home{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:520px){.rm-home{grid-template-columns:1fr}}
+
+/* ---------- docs: glossary popovers and related topics ---------- */
+.prose .gloss{position:relative;color:inherit;text-decoration:none;border-bottom:1px dotted var(--ice);border-radius:3px;cursor:help;transition:color .15s,border-color .15s,background .15s}
+.prose a.gloss{cursor:pointer}
+.prose .gloss:hover,.prose .gloss:focus-visible,.prose .gloss.open{color:var(--ice);border-bottom-color:var(--ice);background:var(--ice-dim);text-decoration:none}
+.prose .gloss code{color:inherit;border-bottom:0}
+.prose .gloss:focus-visible{outline:2px solid var(--ice);outline-offset:2px}
+.gloss-pop{position:absolute;left:50%;bottom:calc(100% + 10px);transform:translate(-50%,4px);display:none;z-index:40;width:max-content;max-width:min(320px,calc(100vw - 32px));padding:12px 14px;border-radius:12px;border:1px solid var(--line-2);background:var(--glass-strong);-webkit-backdrop-filter:blur(14px) saturate(1.3);backdrop-filter:blur(14px) saturate(1.3);box-shadow:var(--shadow-md);color:var(--text-2);font:400 13.5px/1.5 var(--font);text-align:left;white-space:normal;text-transform:none;letter-spacing:normal;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .16s ease,transform .16s ease,visibility 0s linear .16s}
+.gloss-pop::after{content:"";position:absolute;left:50%;top:100%;margin-left:-6px;border:6px solid transparent;border-top-color:var(--line-2)}
+.gloss-pop.below{bottom:auto;top:calc(100% + 10px)}
+.gloss-pop.below::after{top:auto;bottom:100%;border-top-color:transparent;border-bottom-color:var(--line-2)}
+.gloss-pop .gloss-t{display:block;color:var(--text);font:600 13.5px/1.3 var(--display);margin-bottom:4px}
+.gloss-pop .gloss-d{display:block}
+.gloss-pop .gloss-l{display:block;margin-top:7px;color:var(--ember);font-weight:600;font-size:12.5px}
+.prose .gloss:hover>.gloss-pop,.prose .gloss:focus-visible>.gloss-pop,.prose .gloss:focus-within>.gloss-pop,.prose .gloss.open>.gloss-pop{display:block;opacity:1;visibility:visible;transform:translate(-50%,0);transition-delay:0s}
+.table-wrap:has(.gloss:hover),.table-wrap:has(.gloss:focus-within),.table-wrap:has(.gloss.open){overflow:visible}
+.related{margin-top:56px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:var(--card-face)}
+.related .related-h{font:600 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 14px;padding:0;border:0}
+.related ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.related a{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;border:1px solid var(--line-2);background:var(--ghost-bg);color:var(--text-2);font-size:14px;transition:border-color .2s,color .2s,background .2s,transform .2s}
+.related a span{color:var(--ember);transition:transform .2s}
+.related a:hover{border-color:rgba(255,171,64,.5);color:var(--text);background:var(--ghost-bg-hover);text-decoration:none;transform:translateY(-1px)}
+.related a:hover span{transform:translateX(3px)}
+@media (prefers-reduced-motion:reduce){.gloss-pop,.related a,.related a span{transition:none}}
+@media (max-width:760px){.related{padding:18px}}

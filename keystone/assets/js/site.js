@@ -124,3 +124,41 @@
   }
   q.addEventListener('input', function () { render(q.value); });
 })();
+
+/* docs glossary popovers: keep them inside the viewport; tap toggles on touch screens; Esc closes */
+(function () {
+  'use strict';
+  var d = document;
+  var terms = Array.prototype.slice.call(d.querySelectorAll('.prose .gloss'));
+  if (!terms.length) return;
+  function place(t) {
+    var pop = t.querySelector('.gloss-pop'); if (!pop) return;
+    pop.classList.remove('below'); pop.style.marginLeft = '';
+    var r = t.getBoundingClientRect();
+    var navH = parseFloat(getComputedStyle(d.documentElement).getPropertyValue('--nav-h')) || 64;
+    if (r.top - pop.offsetHeight - 12 < navH) pop.classList.add('below');
+    var pr = pop.getBoundingClientRect(), pad = 12, shift = 0;
+    if (pr.left < pad) shift = pad - pr.left; else if (pr.right > innerWidth - pad) shift = innerWidth - pad - pr.right;
+    if (shift) pop.style.marginLeft = shift + 'px';
+    var arrow = null; pop.style.setProperty('--ax', (-shift) + 'px');
+  }
+  terms.forEach(function (t) {
+    t.addEventListener('mouseenter', function () { place(t); });
+    t.addEventListener('focus', function () { place(t); });
+  });
+  d.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    terms.forEach(function (t) { t.classList.remove('open'); });
+    var a = d.activeElement; if (a && a.classList && a.classList.contains('gloss')) a.blur();
+  });
+  if (matchMedia('(hover: none)').matches) {
+    terms.forEach(function (t) {
+      t.addEventListener('click', function (e) {
+        if (t.classList.contains('open')) return; /* second tap follows the link */
+        e.preventDefault(); terms.forEach(function (o) { if (o !== t) o.classList.remove('open'); });
+        t.classList.add('open'); place(t);
+      });
+    });
+    d.addEventListener('click', function (e) { if (!e.target.closest || !e.target.closest('.gloss')) terms.forEach(function (t) { t.classList.remove('open'); }); });
+  }
+})();
