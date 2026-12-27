@@ -17,7 +17,7 @@ The docs pages are rendered from the Keystone-Loader repository's `README.md`, `
 
 ```bash
 # once: get the docs (a full clone, or any checkout that has README.md and docs/)
-git clone https://github.com/Oscarletics/Keystone-Loader ../mod-loader-main-26.3-docs   # from the Pages repo root   # default location, next to this repo
+git clone https://github.com/Oscarletics/Keystone-Loader ../mod-loader-main-26.3-docs   # from the Pages repo root
 
 cd _keystone-src/tools
 npm install
