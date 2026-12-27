@@ -12,6 +12,7 @@ import { features } from './pages-features.mjs';
 import { downloads } from './pages-downloads.mjs';
 import { roadmap } from './pages-roadmap.mjs';
 import { about, configurationHtml, faqHtml, docsHub, FAQ } from './pages-misc.mjs';
+import { writeReleases, releaseSearchEntries } from './pages-releases.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const srcRoot = path.resolve(here, '..');
@@ -75,6 +76,10 @@ write('404.html', layout({
   body: `<section class="phead"><div class="hero-bg"><div class="grid-px"></div></div><div class="wrap"><span class="kicker">404</span><h1>This page is <span class="grad">not here</span></h1><p>The link may be outdated, or the page may have moved. Try the home page, the docs, or downloads.</p><div class="cta" style="margin-top:28px"><a class="btn primary" href="index.html">Home</a><a class="btn ghost" href="docs/index.html">Docs</a><a class="btn ghost" href="downloads.html">Downloads</a></div></div></section>`
 }));
 
+// ---- releases: releases/index.html + releases/<tag>/index.html, from ../data/releases.json ----
+const releases = writeReleases(out);
+index.push(...releaseSearchEntries(releases));
+
 write('assets/js/search-index.js', 'window.KS_INDEX=' + JSON.stringify(index) + ';\n');
 console.log(`docs from ${repo}`);
-console.log(`built ${PAGES.length} doc pages + ${Object.keys(top).length} site pages, ${index.length} search entries`);
+console.log(`built ${PAGES.length} doc pages + ${Object.keys(top).length} site pages + releases index and ${releases.length} release pages, ${index.length} search entries`);

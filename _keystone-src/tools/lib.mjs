@@ -63,7 +63,7 @@ export const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').r
 
 const NAV = [
   ['index.html', 'Home', 'home'], ['features.html', 'Features', 'features'], ['downloads.html', 'Downloads', 'downloads'],
-  ['docs/index.html', 'Docs', 'docs'], ['roadmap.html', 'Roadmap', 'roadmap'], ['about.html', 'About', 'about'],
+  ['docs/index.html', 'Docs', 'docs'], ['releases/', 'Releases', 'releases'], ['roadmap.html', 'Roadmap', 'roadmap'], ['about.html', 'About', 'about'],
 ];
 
 export function layout({ title, desc, root = '', active = '', body, cls = '', path = '' }) {
@@ -119,7 +119,7 @@ ${body}
         <p>A Minecraft mod loader written from scratch. Native mods run unchanged on every supported version; many Fabric, NeoForge and Forge mods load in a compatibility mode.</p>
       </div>
       <div><h4>Project</h4><ul>
-        <li><a href="${root}features.html">Features</a></li><li><a href="${root}downloads.html">Downloads</a></li>
+        <li><a href="${root}features.html">Features</a></li><li><a href="${root}downloads.html">Downloads</a></li><li><a href="${root}releases/">Releases</a></li>
         <li><a href="${root}roadmap.html">Roadmap</a></li><li><a href="${root}about.html">About</a></li></ul></div>
       <div><h4>Docs</h4><ul>
         <li><a href="${root}docs/players.html">Player guide</a></li><li><a href="${root}docs/first-mod.html">Your first mod</a></li>
@@ -127,7 +127,7 @@ ${body}
         <li><a href="${root}docs/faq.html">FAQ &amp; troubleshooting</a></li></ul></div>
       <div><h4>Source</h4><ul>
         <li><a href="${REPO}" rel="noopener">Repository</a></li>
-        <li><a href="${RELEASES}" rel="noopener">Releases</a></li>
+        <li><a href="${RELEASES}" rel="noopener">Releases on GitHub</a></li>
         <li><a href="${REPO}/blob/main/LICENSE" rel="noopener">LGPL-3.0 licence</a></li></ul></div>
     </div>
     <div class="legal">

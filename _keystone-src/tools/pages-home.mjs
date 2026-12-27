@@ -1,5 +1,6 @@
 import { layout, icon, badge, callout, codeBlock, head, REPO, RELEASES, TAG, BUILD } from './lib.mjs';
 import { stageSummary } from './pages-roadmap.mjs';
+import { latestRelease, formatDate, stageOf } from './pages-releases.mjs';
 
 const JAVA = `@Mod("glowberries")
 public final class GlowBerries implements ModInitializer {
@@ -37,6 +38,7 @@ cp -r templates/mod-template ~/mymod && cd ~/mymod
 const feat = (ic, tone, h, p, bullets, href) => `<article class="card reveal"><div class="ico ${tone}">${icon(ic)}</div><h3>${h}</h3><p>${p}</p>${bullets ? `<ul>${bullets.map(b => `<li>${b}</li>`).join('')}</ul>` : ''}${href ? `<a class="more" href="${href}">Learn more ${icon('arrow')}</a>` : ''}</article>`;
 
 export function home() {
+  const latest = latestRelease();
   const cells = Array.from({ length: 16 }, (_, i) => {
     const x = (i * 7 + 3) % 22, y = (i * 5 + 1) % 8;
     const kind = i % 4 === 0 ? 'ice' : (i % 5 === 0 ? 'pop' : 'ember');
@@ -46,7 +48,7 @@ export function home() {
   <div class="hero-bg"><div class="grid-px"></div><i class="orb-3" aria-hidden="true"></i><div class="cells" aria-hidden="true">${cells}</div><div class="fade"></div></div>
   <div class="wrap hero-inner">
     <div>
-      <a class="eyebrow" href="${TAG}" rel="noopener"><b>PRE-RELEASE</b> ${BUILD.version} &middot; ${BUILD.date} ${icon('arrow')}</a>
+      <a class="eyebrow" href="${latest ? `releases/${latest.tag}/` : TAG}"><b>${latest ? stageOf(latest).toUpperCase() : 'PRE-RELEASE'}</b> ${latest ? latest.tag : BUILD.version}${latest && latest.name && latest.name !== latest.tag ? ' &middot; ' + latest.name : ''} &middot; ${latest ? formatDate(latest.publishedAt) : BUILD.date} ${icon('arrow')}</a>
       <h1>Write a mod once. <span class="grad">Run it on every version.</span></h1>
       <p class="lead">Keystone is a Minecraft mod loader written from scratch. Write one Java or Python mod against a version-independent API, and the same jar runs on Minecraft 26.1 through 26.4.1, 1.21.1 and 1.20.1. A compatibility layer also loads many Fabric, NeoForge and Forge mods — on 26.3 and 1.21.1, and at a basic level on 1.20.1.</p>
       <div class="cta">
@@ -155,8 +157,8 @@ export function home() {
 </div></section>
 <section class="s" style="padding-top:56px"><div class="wrap"><div class="band reveal">
   <h2>Try the ${BUILD.version} pre-release</h2>
-  <p>Installer, Prism instances, server folders and example mods are on the <a href="${RELEASES}" rel="noopener">GitHub Releases</a> page. The latest release is ${BUILD.version}, The API Update, with pre-built packages for all nine supported versions: 26.4.1, 26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.1 and 1.20.1.</p>
-  <div class="cta"><a class="btn primary" href="downloads.html">${icon('download')} Downloads</a><a class="btn ghost" href="docs/players.html">${icon('book')} Player guide</a></div>
+  <p>Installer, Prism instances, server folders and example mods are on the <a href="${RELEASES}" rel="noopener">GitHub Releases</a> page. The latest release is <a href="${latest ? `releases/${latest.tag}/` : 'releases/'}">${latest ? latest.tag + (latest.name && latest.name !== latest.tag ? ', ' + latest.name : '') : BUILD.version}</a>, with pre-built packages for all nine supported versions: 26.4.1, 26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.1 and 1.20.1.</p>
+  <div class="cta"><a class="btn primary" href="downloads.html">${icon('download')} Downloads</a><a class="btn ghost" href="docs/players.html">${icon('book')} Player guide</a><a class="btn ghost" href="releases/">Release notes</a></div>
 </div></div></section>`;
 
   return layout({ title: 'Keystone: one stable API, every supported Minecraft version', desc: 'Keystone is a from-scratch Minecraft mod loader. One Java or Python jar runs on 26.1–26.4.1, 1.21.1 and 1.20.1. A compatibility layer loads many Fabric, NeoForge and Forge mods (26.3-only on the 26 line).', active: 'home', path: 'index.html', body: hero + features + versions + compat + modders + road + status });

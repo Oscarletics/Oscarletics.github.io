@@ -16,7 +16,7 @@ const SERVER = `unzip Keystone-26.3-server.zip && cd Keystone-26.3-server
 export function downloads() {
   const latest = `<div class="latest reveal">
     <div><span class="status warn">Alpha</span><h3>Keystone ${BUILD.version} &middot; The API Update</h3><p>Released ${BUILD.date} &middot; artifacts still versioned <code>0.1.0-SNAPSHOT</code> &middot; pre-built for all nine supported Minecraft versions: 26.4.1, 26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.1 and 1.20.1. Alpha software: the API can still change before 1.0, so back up worlds first.</p></div>
-    <div class="cta" style="margin:0"><a class="btn primary" href="${TAG}" rel="noopener">${icon('github')} Open ${BUILD.version} on GitHub</a><a class="btn ghost" href="${RELEASES}" rel="noopener">All releases</a></div>
+    <div class="cta" style="margin:0"><a class="btn primary" href="${TAG}" rel="noopener">${icon('github')} Open ${BUILD.version} on GitHub</a><a class="btn ghost" href="releases/${BUILD.version}/">Release notes</a><a class="btn ghost" href="releases/">All releases</a></div>
   </div>`;
   const players = `<section class="s" id="players"><div class="wrap">
   ${head('For players', 'Download &amp; <span class="grad">install</span>', 'Everything below is attached to the ' + BUILD.version + ' release. No third-party mods are distributed; put your own mod jars in the <code>mods</code> folder.')}

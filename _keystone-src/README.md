@@ -46,3 +46,21 @@ To preview locally: `python3 -m http.server` in the repo root, then open `http:/
 - Fonts (Inter, Space Grotesk, JetBrains Mono) are bundled under the SIL OFL, see `assets/fonts/OFL.txt`. Icons are from Lucide (ISC).
 - Content matches Keystone-Loader `main` and the released [v0.1.0-alpha.2](https://github.com/Oscarletics/Keystone-Loader/releases/tag/v0.1.0-alpha.2), "The API Update" (20 December 2026). The next release is planned to be the "Compatibility Update" (v0.1.0-alpha.3). Download links point at the 7 assets of the alpha.2 release.
 - Open Graph and canonical URLs assume the public host `https://oscarletics.github.io/keystone/`.
+
+## Releases pages
+
+`keystone/releases/` lists every Keystone release, newest first, and `keystone/releases/<tag>/` is that release's own page (description, changelog since the previous release, supported Minecraft versions, GitHub link and downloads). Both are generated at build time from [`data/releases.json`](data/releases.json), so the build needs no network.
+
+To refresh the data after a new release (from `_keystone-src/tools`):
+
+```bash
+node fetch-releases.mjs            # or: node fetch-releases.mjs --git /path/to/Keystone-Loader
+```
+
+It reads the releases of Oscarletics/Keystone-Loader from the GitHub API (sending `KEYSTONE_GITHUB_TOKEN` as a Bearer token if it is set; the token is never printed) and the commits between tags from a local clone (`/workspace/mod-loader` by default, or `--git PATH`; the GitHub compare API if no clone is found). It updates fetched fields (dates, assets, notes, commits) and keeps hand-written ones: `name`, `stage`, `summary`, `description`, `minecraft`, `draft` and `notesOverride` (edited release notes, e.g. with internal asides removed). `--dry-run` reports without writing. A new release is added without a summary or description; the script lists those, so fill them in before building.
+
+- `stage` is the badge text. When missing it is derived from the tag: `-devN` → Early dev build, `-alpha` → Alpha, `-beta` → Beta, `-rc` → Release candidate, otherwise Stable.
+- `draft: true` (or `unreleased: true`) keeps a release off the built site. The planned Compatibility Update (v0.1.0-alpha.3) is stored this way; set it to `false` and add `publishedAt` once it is released.
+- GitHub releases marked as drafts are also left off.
+
+Then rebuild with `node build.mjs` and commit `_keystone-src` and `keystone` together.
