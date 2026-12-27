@@ -1,0 +1,1550 @@
+{
+  "_comment": "Release data for the Keystone releases pages. Refresh with: cd _keystone-src/tools && node fetch-releases.mjs. Hand-written fields (name, stage, summary, description, minecraft, draft, notesOverride) are kept on refresh. Releases with draft: true (or unreleased: true) are left off the built site.",
+  "releases": [
+    {
+      "tag": "v0.1.0-alpha.3",
+      "name": "The Compatibility Update",
+      "publishedAt": null,
+      "stage": "Alpha",
+      "draft": true,
+      "summary": "Planned next release. Not published yet.",
+      "description": "Planned next release. Not published yet.",
+      "previous": "v0.1.0-alpha.2"
+    },
+    {
+      "tag": "v0.1.0-alpha.2",
+      "name": "The API Update",
+      "githubName": "Keystone v0.1.0-alpha.2 — The API Update",
+      "publishedAt": "2026-12-20T17:48:17Z",
+      "stage": "Alpha",
+      "prerelease": true,
+      "summary": "A much larger Java and Python API (Stages 1–6), native mods on nine Minecraft versions, plus the Keystone Settings screen and opt-in local crash reports.",
+      "description": "The second alpha build, The API Update, expands the Keystone API for mod developers. Stages 1–6 add game events, custom blocks and block entities, menus, screens and HUD elements, tools, armour, sounds, particles and entities, saved data and config screens, data, worldgen and enchantments, in both Java and Python, with full Python parity. Native Keystone mods now run on nine Minecraft versions, including 26.1, 26.1.1, 26.1.2, 26.2, 26.4 and 26.4.1. It also adds the Keystone Settings screen and opt-in local crash reports, and fixes 26.x booting under Prism Launcher.",
+      "minecraft": [
+        "26.4.1",
+        "26.4",
+        "26.3",
+        "26.2",
+        "26.1.2",
+        "26.1.1",
+        "26.1",
+        "1.21.1",
+        "1.20.1"
+      ],
+      "previous": "v0.1.0-alpha.1",
+      "url": "https://github.com/Oscarletics/Keystone-Loader/releases/tag/v0.1.0-alpha.2",
+      "commit": "2253266",
+      "assets": [
+        {
+          "name": "Keystone-Installer-0.1.0-SNAPSHOT.exe",
+          "size": 20190208,
+          "sha256": "9e1fcd30f31c995688d0c3f467ced9399a906c3e43482a3bc7012101f64291e4"
+        },
+        {
+          "name": "keystone-installer-0.1.0-SNAPSHOT.jar",
+          "size": 8919190,
+          "sha256": "67b7774c4d567e54887e30cd05f3f6e469636cbd6c296be278b2abaf32679ebf"
+        },
+        {
+          "name": "Keystone-v0.1.0-alpha.2-core-jars.zip",
+          "size": 5113776,
+          "sha256": "210436176990d7369157f517074197fa4015b0dc462a8aed13f99ff7fefa88c4"
+        },
+        {
+          "name": "Keystone-v0.1.0-alpha.2-examples.zip",
+          "size": 152696,
+          "sha256": "33165643e52c8f0087c9286bdda512aa7c2885dff832d313705926760e230306"
+        },
+        {
+          "name": "Keystone-v0.1.0-alpha.2-prism-packs.zip",
+          "size": 93743991,
+          "sha256": "e56e3d9b8a63499958457e84eba9db6cedcbf5e2ab417aef0aa0f1f08d7910f2"
+        },
+        {
+          "name": "Keystone-v0.1.0-alpha.2-server-packs.zip",
+          "size": 81268908,
+          "sha256": "26217c06f5a25c0ff41229ce2cd8b7ca5d257c748c2e3b4e70518e440d754ccd"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 628,
+          "sha256": "bac8b7664a2f0ffcb3b499941f1c8c964626390ff04d697aed305a0b61e8aaf5"
+        }
+      ],
+      "commits": [
+        {
+          "sha": "6df50fe",
+          "date": "2026-11-29",
+          "subject": "docs: clarify 26.x support is 26.3 only"
+        },
+        {
+          "sha": "f0c2c14",
+          "date": "2026-11-29",
+          "subject": "26.x: compile against 26.3 and run earlier 26.x; server smokes pass"
+        },
+        {
+          "sha": "701604e",
+          "date": "2026-11-29",
+          "subject": "26.x: native client support on 26.1–26.2; docs for 26.3-only compat"
+        },
+        {
+          "sha": "f1341d8",
+          "date": "2026-11-29",
+          "subject": "26.x: refuse Fabric/NeoForge below 26.3; ship all 26.x zips"
+        },
+        {
+          "sha": "a79e490",
+          "date": "2026-11-29",
+          "subject": "API expansion stage 1: events, block entities and interactions"
+        },
+        {
+          "sha": "c5d0da4",
+          "date": "2026-12-05",
+          "subject": "docs: rewrite README for the current public-facing main branch"
+        },
+        {
+          "sha": "623d060",
+          "date": "2026-12-05",
+          "subject": "docs: drop private-alpha wording and correct package version lists"
+        },
+        {
+          "sha": "54a9a58",
+          "date": "2026-12-06",
+          "subject": "API expansion stage 2: menus, screens and HUD"
+        },
+        {
+          "sha": "fa339de",
+          "date": "2026-12-06",
+          "subject": "API expansion stage 3: tools, armour, sounds, particles, effects and keys"
+        },
+        {
+          "sha": "75f7f80",
+          "date": "2026-12-06",
+          "subject": "API: custom particle types, Controls key bindings, 26.x player-only sounds"
+        },
+        {
+          "sha": "0c2851c",
+          "date": "2026-12-06",
+          "subject": "Add Starloom showcase: Java and Python twins of stages 1-3"
+        },
+        {
+          "sha": "a9a32cc",
+          "date": "2026-12-06",
+          "subject": "API: custom entities, spawn eggs, simple AI and example mites"
+        },
+        {
+          "sha": "4ebbe50",
+          "date": "2026-12-06",
+          "subject": "API expansion stage 5: saved data, config screen and config sync"
+        },
+        {
+          "sha": "3da0371",
+          "date": "2026-12-06",
+          "subject": "API expansion stage 4 limits: custom models, AI, biomes and aimed throws"
+        },
+        {
+          "sha": "ea34e28",
+          "date": "2026-12-06",
+          "subject": "Stage 6: data, worldgen, enchantments, rendering and cross-mod APIs"
+        },
+        {
+          "sha": "dea3368",
+          "date": "2026-12-06",
+          "subject": "1.20.1: enchantment tags, exact enchantment weights, distinct item art"
+        },
+        {
+          "sha": "fa1ed9e",
+          "date": "2026-12-06",
+          "subject": "Starloom: showcase every Keystone API area (stages 1-6), fix 1.21.1 recipes"
+        },
+        {
+          "sha": "27847c3",
+          "date": "2026-12-06",
+          "subject": "Fix Tester findings: package build, enchantability, smokes, docs"
+        },
+        {
+          "sha": "ef22f5b",
+          "date": "2026-12-08",
+          "subject": "Fix Tester round-2 findings: remote-join smokes, timing races, sweeping alias, stage6 chunk and permission, leftovers"
+        },
+        {
+          "sha": "c7e8202",
+          "date": "2026-12-13",
+          "subject": "docs: describe the API update as unreleased, fix API.md enchantment list, add sweeping alias, Worldgen.place, installer example flags and package check"
+        },
+        {
+          "sha": "0f57370",
+          "date": "2026-12-13",
+          "subject": "site: add the Keystone website source (site/poc c5b3775) to this branch"
+        },
+        {
+          "sha": "d701f55",
+          "date": "2026-12-13",
+          "subject": "site: update for the current docs and redesign the roadmap as stage-grouped cards"
+        },
+        {
+          "sha": "8476625",
+          "date": "2026-12-13",
+          "subject": "Select Keystone's own Mixin service so 26.x boots under Prism"
+        },
+        {
+          "sha": "41b6696",
+          "date": "2026-12-13",
+          "subject": "Converter: count bundled Fabric API jars and runtime interface injection"
+        },
+        {
+          "sha": "a7f0b1c",
+          "date": "2026-12-20",
+          "subject": "docs: add Java and Python API guides for the Stage 1-6 API update"
+        },
+        {
+          "sha": "efc407a",
+          "date": "2026-12-20",
+          "subject": "Local crash reports: opt-in local capture with in-game export button"
+        },
+        {
+          "sha": "bd3b1a9",
+          "date": "2026-12-20",
+          "subject": "Add Minecraft 26.4 support to the 26.x adapter and packaging"
+        },
+        {
+          "sha": "1def02f",
+          "date": "2026-12-20",
+          "subject": "Keystone settings screen: privacy & diagnostics, compatibility cache, mods & info"
+        },
+        {
+          "sha": "caef98f",
+          "date": "2026-12-20",
+          "subject": "Add Minecraft 26.4.1 support alongside 26.4"
+        },
+        {
+          "sha": "7379288",
+          "date": "2026-12-20",
+          "subject": "26.4/26.4.1: render the Keystone Settings screen via the single-argument extractRenderState"
+        },
+        {
+          "sha": "8224c88",
+          "date": "2026-12-20",
+          "subject": "site: regenerate pages after merging the settings screen and 26.4/26.4.1 docs"
+        },
+        {
+          "sha": "2253266",
+          "date": "2026-12-20",
+          "subject": "QA polish F1-F4: wrapped settings hover text on 1.20.1/1.21.1, 26.4/26.4.1 in version lists, blocked-mod wording, installer default 26.4.1"
+        }
+      ],
+      "notes": "## v0.1.0-alpha.2 — The API Update (alpha)\n\nThis is the second alpha build of Keystone. It is **alpha software**: the API can still change, compatibility with other loaders is incomplete, and you should back up worlds before playing.\n\nGradle artifacts are still named `0.1.0-SNAPSHOT`, as on earlier builds.\n\nNative Keystone mods (Java and Python) now run on **nine Minecraft versions**: **26.4.1, 26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1**, 1.21.1 and 1.20.1, on both the client and a dedicated server. The Fabric / NeoForge compatibility layer on the 26 line is still **26.3 only** (see Known caveats).\n\n### Highlights\n\n**Stages 1–6 API expansion (Java and Python)**\n- **Stage 1:** game events, custom blocks, block entities and block interactions.\n- **Stage 2:** custom menus, screens and HUD elements.\n- **Stage 3:** tools, armour, sounds, particles, status effects and key bindings (plus custom particle types).\n- **Stage 4:** custom entities, spawn eggs, simple AI, custom models, biomes and aimed throws.\n- **Stage 5:** saved data, a config screen and config sync.\n- **Stage 6:** data (recipes, tags, loot, advancements), worldgen, enchantments, client rendering hooks and cross-mod hooks.\n- Commands, networking and configuration support across these stages.\n- **Full Python parity:** the Python API covers the same Stage 1–6 areas as the Java API. The Starloom example mod ships as Java and Python twins that showcase every area.\n\n**Minecraft version support**\n- Added native Java and Python support for **26.1, 26.1.1, 26.1.2 and 26.2**, and for the newly released **26.4 and 26.4.1** (Java 25).\n- Prism instance zips, Python Prism zips and dedicated-server zips are provided for all nine versions.\n- The installer now defaults to **Minecraft 26.4.1**.\n\n**Fixes**\n- **26.x Prism Launcher boot fix:** Keystone now selects its own Mixin service, so 26.x boots under Prism Launcher on Java 25 instead of failing during Mixin initialisation.\n- **1.21.1 converter warnings:** bundled (nested) Fabric API jars and runtime interface injection are now recognised, so converting Sodium + Farmer's Delight on 1.21.1 no longer prints spurious warnings for them.\n- The blocked-mod message for converted Fabric/NeoForge mods on 26.4 / 26.4.1 now correctly says they are not supported on that version yet.\n\n**Local crash reports and Keystone Settings**\n- **Opt-in local crash reports**, off by default (`crashReports.local` in `config/keystone.toml`). When enabled, Keystone saves a report with versions, Java/OS, loaded and converted mods, compatibility warnings and the stack trace to `keystone/crash-reports/` (keeping the newest 50, with home paths written as `~`). **Export crash report** copies the latest one to `keystone/crash-reports/export/keystone-crash-report-latest.txt`. Reports stay on your computer; nothing is uploaded.\n- **New Keystone Settings screen** (Mods > Keystone Settings) on 1.20.1, 1.21.1 and all 26.x versions, with three tabs:\n  - **Privacy & Diagnostics:** local crash report toggle and export.\n  - **Compatibility Cache:** cache statistics and a safe **Clear compatibility cache** button (mappings, the remapped game and the Python runtime are kept).\n  - **Mods & Info:** versions, loaded mod counts, Java/OS and local update status.\n\n**Documentation**\n- New comprehensive [Java API guide](https://github.com/Oscarletics/Keystone-Loader/blob/v0.1.0-alpha.2/docs/JAVA_API_GUIDE.md) and [Python API guide](https://github.com/Oscarletics/Keystone-Loader/blob/v0.1.0-alpha.2/docs/PYTHON_API_GUIDE.md) covering Stages 1–6.\n\n### Known caveats\n- **Compatibility conversion on the 26 line is 26.3 only.** Converted Fabric/NeoForge mods are refused with a clear message on 26.1, 26.1.1, 26.1.2, 26.2, 26.4 and 26.4.1; native Keystone mods work there.\n- On 26.3, Sophisticated Backpacks Alchemy / Advanced Alchemy Upgrade icons still show a missing texture (names are correct), custom ingredients are not yet serialized through `Ingredient.CODEC` / `CONTENTS_STREAM_CODEC`, and some custom backpack models log `particle` texture-slot warnings.\n- Farmer's Delight 1.21.1 still has gaps (some events only emulated, the block-break-progress mixin unsupported) and an accepted occasional missing/displaced cooking-pot drop. The native NeoForge Sodium build stays blocked; use the Fabric build.\n- Forge 1.20.1 supports basic mods only.\n- The API is not frozen and may change before Beta.\n- Some docs in this tag (for example the README and roadmap) still describe the API update as unreleased; the release contents above are authoritative.\n- The website has not been redeployed for this release yet.\n\nSee [docs/PLAYERS.md](https://github.com/Oscarletics/Keystone-Loader/blob/v0.1.0-alpha.2/docs/PLAYERS.md), [docs/VERSIONS_26X.md](https://github.com/Oscarletics/Keystone-Loader/blob/v0.1.0-alpha.2/docs/VERSIONS_26X.md) and [docs/COMPAT.md](https://github.com/Oscarletics/Keystone-Loader/blob/v0.1.0-alpha.2/docs/COMPAT.md) for details.\n\n### Downloads\nThis release has **7 assets**:\n- `Keystone-Installer-0.1.0-SNAPSHOT.exe` — Windows installer. Installs Keystone for any of the 9 supported Minecraft versions directly (official Minecraft Launcher or Prism Launcher).\n- `keystone-installer-0.1.0-SNAPSHOT.jar` — cross-platform installer jar (needs Java). Also supports all 9 versions directly.\n- `Keystone-v0.1.0-alpha.2-prism-packs.zip` — all 18 Prism Launcher instance zips (standard and Python variants for each of the 9 versions).\n- `Keystone-v0.1.0-alpha.2-server-packs.zip` — all 9 dedicated-server zips, one per version.\n- `Keystone-v0.1.0-alpha.2-examples.zip` — the 4 example mods: Glow Berries, Python Berries, Starloom (Java) and Starloom (Python).\n- `Keystone-v0.1.0-alpha.2-core-jars.zip` — the 5 core jars: `keystone-api`, `keystone-loader` and the `keystone-adapter` jars for 26.x, 1.21.1 and 1.20.1.\n- `SHA256SUMS.txt` — SHA-256 checksums of the 6 files above.\n\n### Tested\n- Project Tester **PASS** on `2253266`: 84/84 unit tests, package verification for all 9 versions, Go installer tests, 26.x Prism-style Java 25 launches, native Java and Python smokes on 26.4 / 26.4.1, blocked-mod checks, and interactive GUI checks of Keystone Settings and local crash reports on 26.4.1, 26.4, 26.3, 1.21.1 and 1.20.1.\n- Verify downloads with `sha256sum -c SHA256SUMS.txt`."
+    },
+    {
+      "tag": "v0.1.0-alpha.1",
+      "name": "First alpha",
+      "githubName": "v0.1.0-alpha.1",
+      "publishedAt": "2026-11-29T13:52:47Z",
+      "stage": "Alpha",
+      "prerelease": true,
+      "summary": "The first alpha build. Fabric and NeoForge compatibility is now implemented on the 26.3 client and a dedicated 26.3 server.",
+      "description": "The first alpha build of Keystone, released as a private alpha; the release notes say the same version numbering will be used for public alpha builds once Keystone goes public. Its main change is that Fabric and NeoForge compatibility is now implemented on the 26.3 client and a dedicated 26.3 server. It continues to load Fabric, NeoForge and Forge mods in compatibility mode on 1.21.1 and 1.20.1, and native Keystone Java and Python mods on 26.3, 1.21.1 and 1.20.1. Earlier 26.x releases (26.1, 26.1.1, 26.1.2 and 26.2) were not supported.",
+      "minecraft": [
+        "26.3",
+        "1.21.1",
+        "1.20.1"
+      ],
+      "previous": "v0.1.0-dev7",
+      "url": "https://github.com/Oscarletics/Keystone-Loader/releases/tag/v0.1.0-alpha.1",
+      "commit": "6c498b0",
+      "assets": [
+        {
+          "name": "glowberries-0.1.0-SNAPSHOT.jar",
+          "size": 34319,
+          "sha256": "efef107a9ef7ce448962cec80f05b335d21877ab45260c164114415058d15086"
+        },
+        {
+          "name": "Keystone-1.20.1-prism-python.zip",
+          "size": 3341191,
+          "sha256": "8413f558acff2c145a98bf61d170d394213589c79aaed606ebdb3fcad78fcdd9"
+        },
+        {
+          "name": "Keystone-1.20.1-prism.zip",
+          "size": 3320621,
+          "sha256": "122b4c38037a3b7abacd4e81e7bef212603b40eeabf5a62d58ce45f22741644b"
+        },
+        {
+          "name": "Keystone-1.20.1-server.zip",
+          "size": 7881872,
+          "sha256": "b199adaaa6ecb2b5d0da1c6e660f1e875b21f8786f8d50d32b9d6d6f78178820"
+        },
+        {
+          "name": "Keystone-1.21.1-prism-python.zip",
+          "size": 4474409,
+          "sha256": "f771e2fd1d1064ffd32b6929884d6adda51e6d888fad46373a9cd3b8c438b454"
+        },
+        {
+          "name": "Keystone-1.21.1-prism.zip",
+          "size": 4453839,
+          "sha256": "e1c0faad8d85ff56e1d6b6f522462b621036cf8bbc499147509c798b955b8d12"
+        },
+        {
+          "name": "Keystone-1.21.1-server.zip",
+          "size": 7881867,
+          "sha256": "b3c63ce5f45a481e621830d231784ec5d875c6fb4446ab4cc10f01746f7fb8a0"
+        },
+        {
+          "name": "Keystone-26.3-prism-python.zip",
+          "size": 4919793,
+          "sha256": "42fc823eca441a38fa2d76da0e87f193e18e29fa99aaca1b9e47bea5deee5958"
+        },
+        {
+          "name": "Keystone-26.3-prism.zip",
+          "size": 4899223,
+          "sha256": "dd4e442d5fa56584027b15529d9cc22fb67bf4fff6c04bd668d6ae4a65bdd053"
+        },
+        {
+          "name": "Keystone-26.3-server.zip",
+          "size": 7881869,
+          "sha256": "b5ad58c72fd621a3afac875a731784d8f987cdb6988eee078f781d78deca14cc"
+        },
+        {
+          "name": "keystone-adapter-1201-0.1.0-SNAPSHOT.jar",
+          "size": 495664,
+          "sha256": "5b01b1adc5e63e3df93f21b081bd2db97edce3d6e9490531e21e6e0c92a09373"
+        },
+        {
+          "name": "keystone-adapter-1211-0.1.0-SNAPSHOT.jar",
+          "size": 1850502,
+          "sha256": "6a9d1b41790dc6c1a7af2f533edbc421f2f566ed19828c3c720a5bd4ac748cf2"
+        },
+        {
+          "name": "keystone-adapter-26x-0.1.0-SNAPSHOT.jar",
+          "size": 2442218,
+          "sha256": "e2b03df2711881edfee0cb512c195b5b1a2bf98f3d0fce5afd4e9801ba5fe9ef"
+        },
+        {
+          "name": "keystone-api-0.1.0-SNAPSHOT.jar",
+          "size": 56826,
+          "sha256": "11154e4a974aed4f95a4d24d5cc996d0007d6d77665e4a2cabe8288177328eee"
+        },
+        {
+          "name": "Keystone-Installer-0.1.0-SNAPSHOT.exe",
+          "size": 19051008,
+          "sha256": "7e0fd4c6e44db17b95ae4eaef7da111055ba239ec7cb0e4cb700373a4ee59d20"
+        },
+        {
+          "name": "keystone-installer-0.1.0-SNAPSHOT.jar",
+          "size": 7878446,
+          "sha256": "79b9202c218360d6a5f82d65937acb218e4c9052d27dc745bf5a8f930082ae90"
+        },
+        {
+          "name": "keystone-loader-0.1.0-SNAPSHOT.jar",
+          "size": 199623,
+          "sha256": "4c1f77a1532c56fee6534bbcf73538afe20c3121a989063e53859fce552fbb45"
+        },
+        {
+          "name": "pythonberries-0.1.0-SNAPSHOT.jar",
+          "size": 26645,
+          "sha256": "dc8004ac4725f336b9af1a2688b598881ff6b6eb7f20387277b77777f8086f84"
+        }
+      ],
+      "commits": [
+        {
+          "sha": "ff9a3fa",
+          "date": "2026-11-07",
+          "subject": "docs: refactor README and add player, developer and index guides for dev7"
+        },
+        {
+          "sha": "9ab2f22",
+          "date": "2026-11-09",
+          "subject": "NeoForge 1.21.1: villager/wanderer trade events, biome modifiers, ModifyDefaultComponentsEvent, living/interact/tooltip events, tooltip wrapping"
+        },
+        {
+          "sha": "2b080e5",
+          "date": "2026-11-09",
+          "subject": "docs: FD gaps (trades, biome modifiers, tooltip/living events), probe results, Forge FD 1.20.1 check"
+        },
+        {
+          "sha": "b7c703f",
+          "date": "2026-11-09",
+          "subject": "NeoForge: DeferredHolder works where vanilla needs a registry Holder.Reference (fixes player save crash with FD effects); probe effect save/reload"
+        },
+        {
+          "sha": "b520005",
+          "date": "2026-11-09",
+          "subject": "NeoForge compat on 26.x: v26x NeoForge shim set from v1211 via the rename pipeline"
+        },
+        {
+          "sha": "d313445",
+          "date": "2026-11-09",
+          "subject": "NeoForge 26.x: FML 12 loader API (FMLLoader.getCurrent(), FMLEnvironment.getDist(), 3-part VersionInfo), NeoForge version 26.3.0.102"
+        },
+        {
+          "sha": "993f625",
+          "date": "2026-11-09",
+          "subject": "NeoForge 26.x: 26.3 Tags generated from the reference, more ModConfigSpec overloads, block-state id probe, docs"
+        },
+        {
+          "sha": "5f29f8f",
+          "date": "2026-11-15",
+          "subject": "NeoForge 26.x server: 27-mod content set starts"
+        },
+        {
+          "sha": "65feb52",
+          "date": "2026-11-15",
+          "subject": "26.x: Fabric recipe sync, KeyMappingHelper, ResourceLoader v1; first NeoForge client shims"
+        },
+        {
+          "sha": "1c11816",
+          "date": "2026-11-15",
+          "subject": "Own access rules derived from Forge/NeoForge mods' bytecode; stop bundling NeoForge's accesstransformer.cfg"
+        },
+        {
+          "sha": "4c19b37",
+          "date": "2026-11-15",
+          "subject": "Fabric 26.x client APIs for JEI: screen/key/mouse events, client commands v2, chat receive, fluid attributes/rendering, ContainerItemContext; multiplayer recipe sync"
+        },
+        {
+          "sha": "7618943",
+          "date": "2026-11-15",
+          "subject": "Fix tester findings: mod block shape caches, NeoForge entity data serializers, ModelProperty/ModelData on 26.x, hoppers through item capabilities (1.21.1 + 26.x); smoke checks"
+        },
+        {
+          "sha": "badce68",
+          "date": "2026-11-15",
+          "subject": "26.x client: headless runClient (SDL offscreen), Fabric JEI client starts"
+        },
+        {
+          "sha": "69a45ae",
+          "date": "2026-11-15",
+          "subject": "Block entity lifecycle, ServerLifecycleHooks, atomic conversion cache (tester retest at 7618943)"
+        },
+        {
+          "sha": "7a6bcb4",
+          "date": "2026-11-15",
+          "subject": "docs: release stages (alpha/beta), mod failure isolation and AI porting tool plans"
+        },
+        {
+          "sha": "ffce361",
+          "date": "2026-11-15",
+          "subject": "docs: AI porting tool engine design, commented output and paid port report"
+        },
+        {
+          "sha": "5952aa1",
+          "date": "2026-11-15",
+          "subject": "onLoad for block entities of chunks loaded from disk; hopper transfers can't crash the server; restart smoke test"
+        },
+        {
+          "sha": "bbbcae3",
+          "date": "2026-11-15",
+          "subject": "26.x: NeoForge methods on vanilla classes, server reload listeners, FakePlayer"
+        },
+        {
+          "sha": "37349c6",
+          "date": "2026-11-15",
+          "subject": "26.x: IShearable defaults, FluidUtil fluid placement, PlayerEvent.ItemSmeltedEvent"
+        },
+        {
+          "sha": "0e7a061",
+          "date": "2026-11-17",
+          "subject": "docs: telemetry and mod blocklist plan"
+        },
+        {
+          "sha": "178b5ba",
+          "date": "2026-11-17",
+          "subject": "docs: telemetry toggle, public dashboard and settings screen"
+        },
+        {
+          "sha": "d7ec7d4",
+          "date": "2026-11-22",
+          "subject": "26.x: start NeoForge client compatibility layer"
+        },
+        {
+          "sha": "a9d7a39",
+          "date": "2026-11-22",
+          "subject": "docs: NeoForge 26.x client title and world smoke"
+        },
+        {
+          "sha": "41de8a9",
+          "date": "2026-11-22",
+          "subject": "26.x: fluid models, JEI GUI smoke and RecipesReceivedEvent"
+        },
+        {
+          "sha": "10d814b",
+          "date": "2026-11-22",
+          "subject": "docs: content-set title, JEI GUI smoke and remaining 26.x client gaps"
+        },
+        {
+          "sha": "13a3ecf",
+          "date": "2026-11-22",
+          "subject": "26.x: configuration-phase payloads, sendToServer, and content-set backpack GUI smoke"
+        },
+        {
+          "sha": "f02cb31",
+          "date": "2026-11-22",
+          "subject": "docs: content-set world join, backpack GUIs, and config payload coverage"
+        },
+        {
+          "sha": "ca6ee86",
+          "date": "2026-11-22",
+          "subject": "26.x: custom unbaked model loaders, ItemDisplayContext, and backpack bake APIs"
+        },
+        {
+          "sha": "841008c",
+          "date": "2026-11-22",
+          "subject": "docs: custom model loaders and Traveler's backpack GUI after bake"
+        },
+        {
+          "sha": "8169fba",
+          "date": "2026-11-22",
+          "subject": "26.x: official recipe/attachment payloads, HUD, tooltips, FluidUtil"
+        },
+        {
+          "sha": "d899c2e",
+          "date": "2026-11-22",
+          "subject": "docs: dedicated content-set recipe sync, backpack GUIs, and AN client"
+        },
+        {
+          "sha": "43839ec",
+          "date": "2026-11-22",
+          "subject": "26.x: remap built-in registry ids for dedicated recipe sync"
+        },
+        {
+          "sha": "07920b6",
+          "date": "2026-11-22",
+          "subject": "docs: dedicated content-set plus JEI recipe sync now passes"
+        },
+        {
+          "sha": "e5dc64e",
+          "date": "2026-11-22",
+          "subject": "docs: roadmap release 1.0 criteria"
+        },
+        {
+          "sha": "9f009e7",
+          "date": "2026-11-22",
+          "subject": "Tidy licence files: single root LICENSE (LGPL-3.0); GPL-3.0 text in LICENSES/, drop duplicate COPYING.LESSER"
+        },
+        {
+          "sha": "810a5d9",
+          "date": "2026-11-22",
+          "subject": "26.x: JEI/backpack tooltips and placed backpack block rendering"
+        },
+        {
+          "sha": "5dca853",
+          "date": "2026-11-22",
+          "subject": "26.x: real custom ingredients, deferred renderer rebuild, and creative-slot diagnostics"
+        },
+        {
+          "sha": "fbde436",
+          "date": "2026-11-29",
+          "subject": "26.x: add FluidModel.fluidTintSource() for JEI, log creative accepts/drops"
+        },
+        {
+          "sha": "b832415",
+          "date": "2026-11-29",
+          "subject": "26.x: take fluid hover names from FluidType like official NeoForge"
+        },
+        {
+          "sha": "a0c861f",
+          "date": "2026-11-29",
+          "subject": "docs: note SB Alchemy Upgrade missing-texture icons on 26.x"
+        },
+        {
+          "sha": "6c498b0",
+          "date": "2026-11-29",
+          "subject": "docs: mark 26.x Fabric/NeoForge compat implemented for v0.1.0-alpha.1"
+        }
+      ],
+      "notes": "## v0.1.0-alpha.1 (private alpha)\n\nThis is a **private alpha** build. When Keystone goes public, the same version numbering will be used as **public alpha builds**.\n\nGradle artifacts are still named `0.1.0-SNAPSHOT`, as on the earlier dev builds.\n\nSupported Minecraft versions are **26.3**, 1.21.1 and 1.20.1. Earlier 26.x releases (**26.1, 26.1.1, 26.1.2 and 26.2**) are **not supported** — Keystone, including the Fabric and NeoForge compatibility layer, currently only works on Minecraft 26.3 in the 26 line.\n\n### Highlights\n- Fabric and NeoForge compatibility is now implemented on the **26.3** client and a dedicated 26.3 server (Project Tester PASS of `b832415`). This is 26.3 only, not 26.1 / 26.2.\n- Continues to load Fabric / NeoForge 1.21.1 and Fabric / Forge 1.20.1 mods in compatibility mode, plus native Keystone Java and Python mods on 26.3, 1.21.1 and 1.20.1.\n\n### Known open items\n- Sophisticated Backpacks Alchemy Upgrade and Advanced Alchemy Upgrade show missing-texture icons on 26.3 (names are correct).\n- Custom ingredients are not yet serialized through `Ingredient.CODEC` / `CONTENTS_STREAM_CODEC`.\n- Leftover `particle` texture-slot warnings on custom backpack models.\n- Some Farmer's Delight 1.21.1 gaps remain (emulated events, accepted cooking-pot drop risk). The native NeoForge Sodium build stays blocked; use the Fabric build.\n\nSee the README compatibility table and [docs/PLAYERS.md](https://github.com/Oscarletics/Keystone-Loader/blob/v0.1.0-alpha.1/docs/PLAYERS.md) for details. (Docs on `main` after this release were updated to say 26.3 only.)\n\n### Tested on this tag\n- `./gradlew --no-daemon build` — SUCCESS (15s)\n- 27 unit tests, 0 failures (`test --rerun-tasks`)\n- Server smokes (`runServer` + `keystone.smokeTest`) on 1.20.1, 1.21.1 and 26.3 — all ALL PASSED"
+    },
+    {
+      "tag": "v0.1.0-dev7",
+      "name": "JEI + Farmer's Delight on NeoForge 1.21.1, enum extensions",
+      "githubName": "Keystone 0.1.0-dev7: JEI + Farmer's Delight on NeoForge 1.21.1, enum extensions",
+      "publishedAt": "2026-11-07T16:44:00Z",
+      "stage": "Early dev build",
+      "prerelease": true,
+      "summary": "JEI and Farmer's Delight on NeoForge 1.21.1 now work, checked with automated probes and real-input QA, plus generic NeoForge enum extension support.",
+      "description": "This development build got JEI and Farmer's Delight working on NeoForge 1.21.1, though not with full compatibility. JEI's recipe pages, search, tooltips and key binds work, as do Farmer's Delight's crops, cutting board and cooking pot. It also added generic support for NeoForge enum extensions. Some Farmer's Delight gaps remained, such as missing villager trades.",
+      "minecraft": [
+        "26.3",
+        "1.21.1",
+        "1.20.1"
+      ],
+      "previous": "v0.1.0-dev6",
+      "url": "https://github.com/Oscarletics/Keystone-Loader/releases/tag/v0.1.0-dev7",
+      "commit": "2a3dd2a",
+      "assets": [
+        {
+          "name": "glowberries-0.1.0-SNAPSHOT.jar",
+          "size": 22082,
+          "sha256": "27b63f63b86767747256a39e818df775aaa20d71fe49ee8ca85a25167c1b4ef6"
+        },
+        {
+          "name": "Keystone-1.20.1-prism-python.zip",
+          "size": 3216118,
+          "sha256": "5279ebb4ce013a78d4fa0281e2bffd73535806c9a8ccff841096179ccf46a1f8"
+        },
+        {
+          "name": "Keystone-1.20.1-prism.zip",
+          "size": 3207777,
+          "sha256": "db78261426857351d06c7879f7bbc3cce91dd280263fc9ea2484edeee7fa75db"
+        },
+        {
+          "name": "Keystone-1.20.1-server.zip",
+          "size": 5905212,
+          "sha256": "df24296d9e42bd187821a63c1d684265536fd6cbc72bf608854f67c7d242c41d"
+        },
+        {
+          "name": "Keystone-1.21.1-prism-python.zip",
+          "size": 4293098,
+          "sha256": "b213ffd76eae793ef70a4ef40268d50750301c11776254ca8d39651c8191a190"
+        },
+        {
+          "name": "Keystone-1.21.1-prism.zip",
+          "size": 4284757,
+          "sha256": "aa1367f67c749b8748b8b74ad3c8da8ae85e782c63fb535f8fab973748d470c8"
+        },
+        {
+          "name": "Keystone-1.21.1-server.zip",
+          "size": 5905207,
+          "sha256": "0c7301836bdcb4fbdec522f81f261062f1dd93bb4c70e99900469ce865a193a8"
+        },
+        {
+          "name": "Keystone-26.3-prism-python.zip",
+          "size": 3109003,
+          "sha256": "829e88f252c5636f54bc38047741060ccdd4256337d88f13b37730dc5fc07aff"
+        },
+        {
+          "name": "Keystone-26.3-prism.zip",
+          "size": 3100662,
+          "sha256": "3f7fb413fccc98c07d0ff388048ad2cf2f58253d183c1d2a1fd8c7b9f2ab3abd"
+        },
+        {
+          "name": "Keystone-26.3-server.zip",
+          "size": 5905209,
+          "sha256": "2f033737307f9c5e19e0c4b201695a141281e8ed42bb954881e5645eaf439aec"
+        },
+        {
+          "name": "Keystone-Installer-0.1.0-SNAPSHOT.exe",
+          "size": 16662016,
+          "sha256": "b9e3e4d687d0f5fdb23a0839e2a101071ac1a1034f7c1a3140468362b00df80a"
+        },
+        {
+          "name": "keystone-installer-0.1.0-SNAPSHOT.jar",
+          "size": 5926899,
+          "sha256": "b798545233f6bfd5230a266588a4f3f25d4a6d2a7d75b0a79f5751bbe0a4801e"
+        },
+        {
+          "name": "pythonberries-0.1.0-SNAPSHOT.jar",
+          "size": 14409,
+          "sha256": "44af6a366ca6f681776d10283882a6e9dea9a260d6d80559c2cfe2f42cbcfab9"
+        }
+      ],
+      "commits": [
+        {
+          "sha": "cf03954",
+          "date": "2026-11-07",
+          "subject": "neoforge 1.21.1: custom ingredients and neoforge:conditions"
+        },
+        {
+          "sha": "fb25ce7",
+          "date": "2026-11-07",
+          "subject": "neoforge 1.21.1: global loot modifiers and loot conditions"
+        },
+        {
+          "sha": "77bdb72",
+          "date": "2026-11-07",
+          "subject": "neoforge 1.21.1: screen/recipe client events, key mapping, item and model extensions (JEI runtime)"
+        },
+        {
+          "sha": "08a212f",
+          "date": "2026-11-07",
+          "subject": "neoforge 1.21.1: item/stack extensions, fluid stacks, recipe matcher, block-state ids, patched members"
+        },
+        {
+          "sha": "fa97089",
+          "date": "2026-11-07",
+          "subject": "test: opt-in JEI/Farmer's Delight feature probe (-Pkeystone.compatProbe=true)"
+        },
+        {
+          "sha": "ee6ba80",
+          "date": "2026-11-07",
+          "subject": "docs: JEI and Farmer's Delight status on NeoForge 1.21.1"
+        },
+        {
+          "sha": "a0f6490",
+          "date": "2026-11-07",
+          "subject": "docs: JEI/FD feature probes and limits in TESTING.md"
+        },
+        {
+          "sha": "d5dfa65",
+          "date": "2026-11-07",
+          "subject": "test+docs: Sodium and chat-mod feature probes; NeoForge Sodium investigated and kept blocked"
+        },
+        {
+          "sha": "b0dc30f",
+          "date": "2026-11-07",
+          "subject": "Fix JEI hover crash: real tooltip path, input events, FD hooks and probes"
+        },
+        {
+          "sha": "a64d41d",
+          "date": "2026-11-07",
+          "subject": "Route NeoForge subscriber listeners by event bus; fix cooking pot tooltip crash"
+        },
+        {
+          "sha": "7fef55f",
+          "date": "2026-11-07",
+          "subject": "Order mod key categories so Controls > Key Binds opens; key binds and chat key probes"
+        },
+        {
+          "sha": "01b1d3f",
+          "date": "2026-11-07",
+          "subject": "Fix JEI tag info crash and in-world mouse clicks; NeoForge API audit fixes and probes"
+        },
+        {
+          "sha": "1c807c6",
+          "date": "2026-11-07",
+          "subject": "Send NeoForge menu extra data with the open itself; keep client payload order"
+        },
+        {
+          "sha": "e84c402",
+          "date": "2026-11-07",
+          "subject": "NeoForge enum extensions at class load; FD cooking pot screen, recipe book, skillet pose"
+        },
+        {
+          "sha": "7c983b9",
+          "date": "2026-11-07",
+          "subject": "Map NeoForge Supplier overloads of DataComponentMap.Builder/DataComponentHolder; filled-pot survival break probe"
+        },
+        {
+          "sha": "2facaa9",
+          "date": "2026-11-07",
+          "subject": "Filled-pot probe: count drops already auto-picked-up by the player"
+        },
+        {
+          "sha": "953f46c",
+          "date": "2026-11-07",
+          "subject": "docs: accepted unexplained occasional missing/displaced pot drops"
+        }
+      ],
+      "notes": "**Pre-release.** JEI and Farmer's Delight on NeoForge 1.21.1. This is not full compatibility.\n\n### New since dev6\n- **JEI on NeoForge 1.21.1:** recipe pages, uses/recipes navigation, history, tag pages, search, hover tooltips, key binds.\n- **Farmer's Delight on NeoForge 1.21.1:** crops and rich soil, cutting board, cooking pot (screen, recipe book, cooking, steam, serving), skillet arm pose, cooking pot tooltips.\n- **Generic NeoForge `enumextensions.json` / `EnumProxy` support:** constants are added at class load, with explicit validation.\n- **Menu extra data:** one open-menu payload that works with integrated and dedicated servers.\n- **Mod event subscribers:** routed to the correct event bus.\n- **Key mappings:** key categories, and several mappings on one key.\n- **NeoForge data-component `Supplier` overloads:** a server crash when breaking a filled cooking pot is fixed.\n\n### Testing\n- **Automated probes** (scripted input in throwaway worlds; not manual play):\n  - Integrated server: JEI+FD, and FD mixed with Fabric Sodium.\n  - A separate dedicated server with a client, joined twice.\n  - Fabric 1.21.1 and Forge 1.20.1 smoke tests.\n- **Real-input QA** (Project Tester, Survival world): JEI screens, tooltips, key binds, cutting board, cooking pot GUI and cooking, recipe book tabs. Breaking a filled pot in Survival, picking it up, reading its tooltip, placing it and reopening it kept the meal.\n\n### Known gaps and caveats\n- **Farmer's Delight:**\n  - Villager trades are missing (the trade event is not posted).\n  - Some events are only emulated (crop growth, mob griefing, effect cures), not fully supported.\n  - The soup lines added through `ItemTooltipEvent` are missing.\n  - There is no tooltip wrapping, and the `RenderTooltipEvent` getters are not reached.\n  - Data-generation APIs are not provided.\n- **Accepted risk:** in 2 of about 8 automated breaks of a filled cooking pot, a dropped item (the tomatoes once; the pot and the tomatoes once) was not where the test looked.\n  - Server logging showed every drop spawned and none was destroyed; one case was normal auto-pickup.\n  - The other cases were not fully traced, so an occasional missing or displaced drop is unexplained but not proven to be data loss.\n  - The manual break/pickup/place cycle kept the meal.\n- **Sodium:** supported through its **Fabric** build, alone or mixed with NeoForge mods. The native NeoForge Sodium build stays **blocked**.\n- **Forge 1.20.1:** basic content mods only.\n- **26.x:** NeoForge mods there are deferred.\n- **Enum extensions:** only enums implementing `IExtensibleEnum`, plus `RecipeBookType`, `RecipeBookCategories` and `ArmPose`. Client and server need the same mods.\n- **Third-party mods:** none are distributed. The only bundled mods are the Glow Berries and Python Berries examples."
+    },
+    {
+      "tag": "v0.1.0-dev6",
+      "name": "26.x first-boot crash fix (No Chat Reports), access widener fixes",
+      "githubName": "Keystone 0.1.0-dev6: 26.x first-boot crash fix (No Chat Reports), access widener fixes",
+      "publishedAt": "2026-11-01T21:23:53Z",
+      "stage": "Early dev build",
+      "prerelease": true,
+      "summary": "Fixes a first-boot crash with No Chat Reports (Fabric) on 26.3, and applies Fabric API's access wideners on 26.x, so AppleSkin now fully works on 26.3.",
+      "description": "A fix release for a crash on first boot with No Chat Reports (Fabric) on 26.3. The cause was that 26.x Fabric mods ship their access wideners as .classtweaker files, which Keystone did not recognise; Keystone now reads both formats. It also applies Fabric API's transitive access wideners on 26.x, so AppleSkin now fully works on 26.3.",
+      "minecraft": [
+        "26.3",
+        "1.21.1",
+        "1.20.1"
+      ],
+      "previous": "v0.1.0-dev5",
+      "url": "https://github.com/Oscarletics/Keystone-Loader/releases/tag/v0.1.0-dev6",
+      "commit": "d6cba07",
+      "assets": [
+        {
+          "name": "glowberries-0.1.0-SNAPSHOT.jar",
+          "size": 22082,
+          "sha256": "27b63f63b86767747256a39e818df775aaa20d71fe49ee8ca85a25167c1b4ef6"
+        },
+        {
+          "name": "Keystone-1.20.1-prism-python.zip",
+          "size": 3203579,
+          "sha256": "963785bf5f7e9170007352fd2f783382e1e6aeb09ef34905962ce7e0cf18d8e2"
+        },
+        {
+          "name": "Keystone-1.20.1-prism.zip",
+          "size": 3195238,
+          "sha256": "615b6e58632306650133b87d38c9ca16bc6cf7fb38745156f337ceaab5b6c98b"
+        },
+        {
+          "name": "Keystone-1.20.1-server.zip",
+          "size": 5764348,
+          "sha256": "67b66a2000ec5e4e25f5f7e5c1f75cd0dbe79f3a441f86b73549b1f4cf269d97"
+        },
+        {
+          "name": "Keystone-1.21.1-prism-python.zip",
+          "size": 4164845,
+          "sha256": "83c7d6e8f57f8cddca601441ddd9da818ad5c572603550eccdc0513d185d78d5"
+        },
+        {
+          "name": "Keystone-1.21.1-prism.zip",
+          "size": 4156504,
+          "sha256": "72b982633ba9baca05c9983a179f13c3f72ba1a02aa33cee8f81e70d0d0eeb67"
+        },
+        {
+          "name": "Keystone-1.21.1-server.zip",
+          "size": 5764343,
+          "sha256": "c715ae7ee1fdd9a2eb7aa79b335c069fef664b2f0d96212cc3e947ebc7931a2c"
+        },
+        {
+          "name": "Keystone-26.3-prism-python.zip",
+          "size": 3105409,
+          "sha256": "b03f885dc65ea53af8a1d4dcc97d64d6ecf17f05230f52385e65a3b5575a3422"
+        },
+        {
+          "name": "Keystone-26.3-prism.zip",
+          "size": 3097068,
+          "sha256": "f0cd030b6afbf282cba6024195075c4b0647c04db3b0f8732cd7d5e2394598eb"
+        },
+        {
+          "name": "Keystone-26.3-server.zip",
+          "size": 5764345,
+          "sha256": "1a0fc90686f3533704c1588d95a599f903c63e10716e59492b0dc80b5f4e9d52"
+        },
+        {
+          "name": "Keystone-Installer-0.1.0-SNAPSHOT.exe",
+          "size": 16513024,
+          "sha256": "651e60289e8736da2cc416997e6d88f766444375ed94e73b5073ffc8d806d02c"
+        },
+        {
+          "name": "keystone-installer-0.1.0-SNAPSHOT.jar",
+          "size": 5786151,
+          "sha256": "4a617af85777690662e73dc580c4498ee589efa3f5a18dbae94013df02c679fc"
+        },
+        {
+          "name": "pythonberries-0.1.0-SNAPSHOT.jar",
+          "size": 14409,
+          "sha256": "44af6a366ca6f681776d10283882a6e9dea9a260d6d80559c2cfe2f42cbcfab9"
+        }
+      ],
+      "commits": [
+        {
+          "sha": "01d6af5",
+          "date": "2026-11-01",
+          "subject": "Fix NCR first-boot crash on 26.x: read Fabric .classtweaker files (26.x access widener format); apply Fabric API's transitive wideners; onboarding-screen regression smoke; 26.x ServerTickEvents level names"
+        },
+        {
+          "sha": "d6cba07",
+          "date": "2026-11-01",
+          "subject": "docs: dev6 fixes and first-boot smoke"
+        }
+      ],
+      "notes": "Pre-release. Fixes the crash Oscar reported: \"When I run it with NoChatReports Fabric on 26.3 the game crashes on first boot.\"\n\n## Fixes\n- **No Chat Reports (Fabric) on 26.3 no longer crashes on first boot** (the accessibility onboarding screen). Cause: 26.x Fabric mods ship their access wideners as `.classtweaker` files (`classTweaker v1` header), which Keystone didn't recognise, so NCR's widening of `OptionsScreen.TELEMETRY` was never applied. Keystone now reads both formats.\n- **Fabric API's transitive access wideners are applied on 26.x.** Keystone provides Fabric API itself, so these used to be lost. **AppleSkin now fully works on 26.3.**\n- 26.x `ServerTickEvents.START/END_LEVEL_TICK` names added.\n\n## New regression test\n`-Pkeystone.onboarding=true` runs the client smoke from a fresh `options.txt`, so the first-boot onboarding screen opens. It passes on 26.3 and 1.21.1 with No Chat Reports, and it reproduces the dev5 crash when the fix is removed.\n\n## Smoke results (1 Nov 2026)\nAll passed: Fabric 26.3 set (JEI partial), Fabric 1.21.1, NeoForge 1.21.1 set, Sodium, Farmer's Delight (partial), Forge 1.20.1."
+    },
+    {
+      "tag": "v0.1.0-dev5",
+      "name": "Sodium, Farmer's Delight (partial) and 26.x compat mode",
+      "githubName": "Keystone 0.1.0-dev5: Sodium, Farmer's Delight (partial) and 26.x compat mode",
+      "publishedAt": "2026-11-01T19:10:28Z",
+      "stage": "Early dev build",
+      "prerelease": true,
+      "summary": "Sodium (Fabric build) and Farmer's Delight (NeoForge) work partially on 1.21.1, and Fabric mods built for 26.3 now load on Keystone 26.3.",
+      "description": "This development build worked towards getting mods like Sodium and Farmer's Delight to work at least partially, and brought compatibility mode to 26.x. Sodium's Fabric build loads and renders the world on 1.21.1, and Farmer's Delight on NeoForge 1.21.1 loads its blocks, items, food and most recipes. Fabric mods built for 26.3 now load on Keystone 26.3, and the 26.3 Mods screen gained the compatibility report.",
+      "minecraft": [
+        "26.3",
+        "1.21.1",
+        "1.20.1"
+      ],
+      "previous": "v0.1.0-dev4",
+      "url": "https://github.com/Oscarletics/Keystone-Loader/releases/tag/v0.1.0-dev5",
+      "commit": "a312dba",
+      "assets": [
+        {
+          "name": "glowberries-0.1.0-SNAPSHOT.jar",
+          "size": 22082,
+          "sha256": "27b63f63b86767747256a39e818df775aaa20d71fe49ee8ca85a25167c1b4ef6"
+        },
+        {
+          "name": "Keystone-1.20.1-prism-python.zip",
+          "size": 3201609,
+          "sha256": "6df5510d1d0122c8ee50560ab276aac52b89bf7bb264c47b97b0497517651897"
+        },
+        {
+          "name": "Keystone-1.20.1-prism.zip",
+          "size": 3193268,
+          "sha256": "7ebc781450cea712bccc189f048ec396685fbdf1fc0c8be35ca69a4c03e500b2"
+        },
+        {
+          "name": "Keystone-1.20.1-server.zip",
+          "size": 5759960,
+          "sha256": "4aa71b6d7041f939e00e4d07b59456b752c66a598654ab73b13d9f1b83bd1d84"
+        },
+        {
+          "name": "Keystone-1.21.1-prism-python.zip",
+          "size": 4162539,
+          "sha256": "93faf2cbc61aac65106fa4cb49293f73349b96a7cdf7d4195f2a62efca81953c"
+        },
+        {
+          "name": "Keystone-1.21.1-prism.zip",
+          "size": 4154198,
+          "sha256": "5af1fbaa0ab657cd55b6ce33fd456967873dc02e54d48c325a030b178fa4d966"
+        },
+        {
+          "name": "Keystone-1.21.1-server.zip",
+          "size": 5759955,
+          "sha256": "0b591d8f2edc20071c44858d2668a78ded72497a44f8d48829e8365415030bd9"
+        },
+        {
+          "name": "Keystone-26.3-prism-python.zip",
+          "size": 3103049,
+          "sha256": "1c091424e06f367c133db872ed07b8da98909046feddb06d0878343188853a9c"
+        },
+        {
+          "name": "Keystone-26.3-prism.zip",
+          "size": 3094708,
+          "sha256": "824ac44a17cc7ab4176a89b16f9357a6cb674b54945950a2d607cc954c92fdcb"
+        },
+        {
+          "name": "Keystone-26.3-server.zip",
+          "size": 5759957,
+          "sha256": "2de3d6204cc8cec0c12bffa53b00d376283d4fcc75c4928ab5ced53de4b5caa1"
+        },
+        {
+          "name": "Keystone-Installer-0.1.0-SNAPSHOT.exe",
+          "size": 16506880,
+          "sha256": "2ccf7a28dce50a1be838a11bfc2436aa815f0bf7316ddb55827f56234013919b"
+        },
+        {
+          "name": "keystone-installer-0.1.0-SNAPSHOT.jar",
+          "size": 5781557,
+          "sha256": "c68f117ad244b2b7fdb5c21ad1940676da1b4001e252755fb3481312dbf5b769"
+        },
+        {
+          "name": "pythonberries-0.1.0-SNAPSHOT.jar",
+          "size": 14409,
+          "sha256": "44af6a366ca6f681776d10283882a6e9dea9a260d6d80559c2cfe2f42cbcfab9"
+        }
+      ],
+      "commits": [
+        {
+          "sha": "74125d6",
+          "date": "2026-11-01",
+          "subject": "Compat: map mixin selectors with descriptors (overloaded targets); load uncovered nested Fabric API modules"
+        },
+        {
+          "sha": "a97e148",
+          "date": "2026-11-01",
+          "subject": "Compat: run Fabric client entrypoints early in Minecraft.<init>, like Fabric"
+        },
+        {
+          "sha": "133f656",
+          "date": "2026-11-01",
+          "subject": "Compat: Fabric Sodium 1.21.1 experimental (TriState shim); NeoForge/Forge Sodium blocked"
+        },
+        {
+          "sha": "536c5dd",
+          "date": "2026-11-01",
+          "subject": "Compat: drop single mixins into patched-only code (exact descriptors, declared methods) instead of the whole mod; accessors still block; Lithium (NeoForge) blocked"
+        },
+        {
+          "sha": "c7b85de",
+          "date": "2026-11-01",
+          "subject": "NeoForge: shaped constructor rewrite (FenceGateBlock sounds), XTags.create, lootFrom, food/effect/crafting-remainder/isAreaLoaded redirects"
+        },
+        {
+          "sha": "e7ddad0",
+          "date": "2026-11-01",
+          "subject": "NeoForge: ItemAbility/ItemAbilities and ItemStack.canPerformAction from vanilla tool classes"
+        },
+        {
+          "sha": "2595748",
+          "date": "2026-11-01",
+          "subject": "Client smoke (1.21.1): fail fast on the data pack load failure screen"
+        },
+        {
+          "sha": "a956398",
+          "date": "2026-11-01",
+          "subject": "26.x compat mode: Fabric layer for 26.x mods (translated shims, payload networking, extraMods in runClient)"
+        },
+        {
+          "sha": "74b4623",
+          "date": "2026-11-01",
+          "subject": "26.x: block NeoForge mods at conversion (no NeoForge layer on 26.x yet)"
+        },
+        {
+          "sha": "9f710b8",
+          "date": "2026-11-01",
+          "subject": "26.x mods screen: compatibility report (per-mod status, blocked mods, summary)"
+        },
+        {
+          "sha": "a312dba",
+          "date": "2026-11-01",
+          "subject": "docs: dev5 compatibility results, 26.x compat mode, smoke instructions"
+        }
+      ],
+      "notes": "Pre-release. Oscar asked: \"I think that you should work towards getting mods like Sodium and Farmer's Delight to work at least partially as well as working on bringing it to 26.x as well.\"\n\n## What's new\n- **Sodium (Fabric build) works partially on 1.21.1**: it loads and renders the world. NeoForge/Forge builds of Sodium are blocked with a \"use the Fabric build\" message.\n- **Farmer's Delight (NeoForge) works partially on 1.21.1**: blocks, items, food and most recipes load. Missing: about 140 recipes that use NeoForge custom ingredient types, global loot modifiers, the `can_item_perform_ability` loot condition, and one cosmetic mixin.\n- **26.x compat mode**: Fabric mods built for 26.3 now load on Keystone 26.3. Chunky, Clumps, No Chat Reports, Cloth Config, Fast IP Ping, FerriteCore and Lithium work; AppleSkin and JEI work partially. Fabric API's jar is skipped because Keystone provides it. NeoForge mods on 26.x are blocked with a clear message (no NeoForge layer for 26.x yet).\n- **Compatibility report on the 26.3 mods screen** (already on 1.21.1/1.20.1).\n- A single failing mixin in a converted mod is now dropped with a warning instead of blocking the whole mod. More NeoForge redirects (patched constructors, ItemAbility, food, tags, crafting remainders).\n\n## Test results (client world smoke, 1 Nov 2026)\n| Set | MC | Result |\n|---|---|---|\n| Fabric set | 1.21.1 | ALL PASSED, 15 mods |\n| NeoForge set (24 jars) | 1.21.1 | ALL PASSED, 25 mods loaded, 4 blocked (Architectury, Controlling, FerriteCore-neo, Lithium-neo) |\n| Sodium | 1.21.1 | ALL PASSED (partial) |\n| Farmer's Delight | 1.21.1 | ALL PASSED (partial) |\n| Forge set | 1.20.1 | ALL PASSED, 9 mods |\n| Fabric 26.3 set | 26.3 | ALL PASSED, 13 mods |\n\nFull table: docs/COMPAT.md §7. Third-party mods aren't included; download them from their official pages.",
+      "notesOverride": "Pre-release.\n\n## What's new\n- **Sodium (Fabric build) works partially on 1.21.1**: it loads and renders the world. NeoForge/Forge builds of Sodium are blocked with a \"use the Fabric build\" message.\n- **Farmer's Delight (NeoForge) works partially on 1.21.1**: blocks, items, food and most recipes load. Missing: about 140 recipes that use NeoForge custom ingredient types, global loot modifiers, the `can_item_perform_ability` loot condition, and one cosmetic mixin.\n- **26.x compat mode**: Fabric mods built for 26.3 now load on Keystone 26.3. Chunky, Clumps, No Chat Reports, Cloth Config, Fast IP Ping, FerriteCore and Lithium work; AppleSkin and JEI work partially. Fabric API's jar is skipped because Keystone provides it. NeoForge mods on 26.x are blocked with a clear message (no NeoForge layer for 26.x yet).\n- **Compatibility report on the 26.3 mods screen** (already on 1.21.1/1.20.1).\n- A single failing mixin in a converted mod is now dropped with a warning instead of blocking the whole mod. More NeoForge redirects (patched constructors, ItemAbility, food, tags, crafting remainders).\n\n## Test results (client world smoke, 1 Nov 2026)\n| Set | MC | Result |\n|---|---|---|\n| Fabric set | 1.21.1 | ALL PASSED, 15 mods |\n| NeoForge set (24 jars) | 1.21.1 | ALL PASSED, 25 mods loaded, 4 blocked (Architectury, Controlling, FerriteCore-neo, Lithium-neo) |\n| Sodium | 1.21.1 | ALL PASSED (partial) |\n| Farmer's Delight | 1.21.1 | ALL PASSED (partial) |\n| Forge set | 1.20.1 | ALL PASSED, 9 mods |\n| Fabric 26.3 set | 26.3 | ALL PASSED, 13 mods |\n\nFull table: docs/COMPAT.md §7. Third-party mods aren't included; download them from their official pages."
+    },
+    {
+      "tag": "v0.1.0-dev4",
+      "name": "NeoForge content mods and compat report",
+      "githubName": "Keystone 0.1.0-dev4: NeoForge content mods and compat report",
+      "publishedAt": "2026-11-01T18:12:35Z",
+      "stage": "Early dev build",
+      "prerelease": true,
+      "summary": "Broader NeoForge 1.21.1 support, compatibility patches and a compatibility report in the Mods screen, plus player join and leave events in the API.",
+      "description": "The Phase 5 development build broadened support for NeoForge content mods and added compatibility patches and a compatibility report. NeoForge 1.21.1 mods gained much broader API coverage, and the Mods screen gained a compatibility report showing the loader, target version and status of each converted mod, with blocked mods listed with the reason. The release notes include smoke-test results for NeoForge 1.21.1, Forge 1.20.1 and Fabric 1.21.1 mods.",
+      "minecraft": [
+        "26.3",
+        "1.21.1",
+        "1.20.1"
+      ],
+      "previous": "v0.1.0-dev3",
+      "url": "https://github.com/Oscarletics/Keystone-Loader/releases/tag/v0.1.0-dev4",
+      "commit": "ad1832b",
+      "assets": [
+        {
+          "name": "glowberries-0.1.0-SNAPSHOT.jar",
+          "size": 22082,
+          "sha256": "27b63f63b86767747256a39e818df775aaa20d71fe49ee8ca85a25167c1b4ef6"
+        },
+        {
+          "name": "Keystone-1.20.1-prism-python.zip",
+          "size": 3193102,
+          "sha256": "d6334b790d0057ee06337dca08b67d598517d4ea7fd94854003fb7729d9b033c"
+        },
+        {
+          "name": "Keystone-1.20.1-prism.zip",
+          "size": 3184761,
+          "sha256": "03d6f8d783828d9feb61959f126f29753c82c93cdf4720180b3179bcce29c99f"
+        },
+        {
+          "name": "Keystone-1.20.1-server.zip",
+          "size": 5578262,
+          "sha256": "fc2949eb53a138f51fe1e91338ba8703895073a0153a1dd5f7d021efdd54ce1c"
+        },
+        {
+          "name": "Keystone-1.21.1-prism-python.zip",
+          "size": 4150611,
+          "sha256": "7c586b6422fe7e4b88cdfff6d561e43d026a18ecb6af6a8164f82e7f7c94b0d9"
+        },
+        {
+          "name": "Keystone-1.21.1-prism.zip",
+          "size": 4142270,
+          "sha256": "c07cce48639ca69714e4c9d88ce31ccbef924f6827593e95556b2d11b0e0db65"
+        },
+        {
+          "name": "Keystone-1.21.1-server.zip",
+          "size": 5578257,
+          "sha256": "dfc5ab7db9b4bf4812e03ff5e7856f996f4547fcebb808f4d66f638a01166ee5"
+        },
+        {
+          "name": "Keystone-26.3-prism-python.zip",
+          "size": 2929148,
+          "sha256": "0066a21294ac5e1198870389652ccf454ed6f51272c03e33abb1da0bd2c2d871"
+        },
+        {
+          "name": "Keystone-26.3-prism.zip",
+          "size": 2920807,
+          "sha256": "33909da14942cba606de6e2586812d6c3f52a976f32dfa45fadd39e0331ed610"
+        },
+        {
+          "name": "Keystone-26.3-server.zip",
+          "size": 5578259,
+          "sha256": "da79f081e1bf30df1e1c062dfbe19072cd6675ec0ab6054b31c49320f706e491"
+        },
+        {
+          "name": "Keystone-Installer-0.1.0-SNAPSHOT.exe",
+          "size": 16290304,
+          "sha256": "7ea32b43f9bac93638feafd2ca19f52e187552161a52c8f6d9f3e1f8e5c06b1b"
+        },
+        {
+          "name": "keystone-installer-0.1.0-SNAPSHOT.jar",
+          "size": 5600021,
+          "sha256": "4ec8dedc85c9b42ebd575f081d00071a7064541aee971e26a102669b79982ded"
+        },
+        {
+          "name": "pythonberries-0.1.0-SNAPSHOT.jar",
+          "size": 14409,
+          "sha256": "44af6a366ca6f681776d10283882a6e9dea9a260d6d80559c2cfe2f42cbcfab9"
+        }
+      ],
+      "commits": [
+        {
+          "sha": "560c378",
+          "date": "2026-11-01",
+          "subject": "Compat: converter pipeline for Fabric/Forge/NeoForge jars"
+        },
+        {
+          "sha": "0668d48",
+          "date": "2026-11-01",
+          "subject": "Compat: provides aliases, mixin pruning, implicit accessor targets, Mixin synthetic classes"
+        },
+        {
+          "sha": "24679ff",
+          "date": "2026-11-01",
+          "subject": "Compat: Fabric API layer for 1.21.1 and 1.20.1"
+        },
+        {
+          "sha": "dc7ea89",
+          "date": "2026-11-01",
+          "subject": "Compat: Fabric method-reference entrypoints; MixinExtras loads parent-first"
+        },
+        {
+          "sha": "df0daa0",
+          "date": "2026-11-01",
+          "subject": "NeoForge 1.21.1 compatibility layer: @Mod/event bus/DeferredRegister/ModConfigSpec/payloads shims, LoaderEvents game hooks, block mods whose mixins target NeoForge-patched code"
+        },
+        {
+          "sha": "946ce05",
+          "date": "2026-11-01",
+          "subject": "NeoForge client: Gui leftHeight/rightHeight, ItemStack.getFoodProperties(LivingEntity), fault-isolated HUD layers; skip mixins that hook renumbered lambdas"
+        },
+        {
+          "sha": "e4fb520",
+          "date": "2026-11-01",
+          "subject": "Forge 1.20.1 basic compatibility layer; bundle NightConfig; block mods needing loader-only libraries"
+        },
+        {
+          "sha": "4169940",
+          "date": "2026-11-01",
+          "subject": "Loader: generated NeoForge API stubs, NeoForge access transformer, patched-member redirects, client-only member stripping on servers"
+        },
+        {
+          "sha": "becf780",
+          "date": "2026-11-01",
+          "subject": "Compat common: entity attributes, layer definitions, registry value binding, lenient creative tab positions, stable mod worldgen, lambda listener types"
+        },
+        {
+          "sha": "e045315",
+          "date": "2026-11-01",
+          "subject": "NeoForge content API: capabilities, item/fluid/energy handlers, menus, client registration events, attachments, tags, permissions, RegisterEvent, scan data; per-mod failure isolation"
+        },
+        {
+          "sha": "c92688e",
+          "date": "2026-11-01",
+          "subject": "NeoForge client: KeyMapping constructors, payload send/hasChannel, render layers, persistent data, level/entity/stack getCapability redirects"
+        },
+        {
+          "sha": "4e11e8e",
+          "date": "2026-11-01",
+          "subject": "Compat: initialise jar-in-jar mods (e.g. SpectreLib) before their parent mod"
+        },
+        {
+          "sha": "dafc61a",
+          "date": "2026-11-01",
+          "subject": "Compat patches: per mod id + version table; FerriteCore (NeoForge) and Sodium blocked with clear messages"
+        },
+        {
+          "sha": "fc29707",
+          "date": "2026-11-01",
+          "subject": "NeoForge: Entity.isMultipartEntity redirect"
+        },
+        {
+          "sha": "f5e4fa8",
+          "date": "2026-11-01",
+          "subject": "Compat report in the Mods screen: per-mod loader/status line, blocked mods listed, summary on the Keystone entry"
+        },
+        {
+          "sha": "a18d665",
+          "date": "2026-11-01",
+          "subject": "API: fire PlayerEvents.JOIN and add PlayerEvents.LEAVE on 1.20.1, 1.21.1 and 26.x; Python PLAYER_JOIN/PLAYER_LEAVE"
+        },
+        {
+          "sha": "d435972",
+          "date": "2026-11-01",
+          "subject": "Examples and docs: join/leave listeners in Glow Berries and Python Berries; API events table"
+        },
+        {
+          "sha": "ad1832b",
+          "date": "2026-11-01",
+          "subject": "Docs: Phase 5 strategy, compat patches and dev4 results table (COMPAT), exit criteria (ROADMAP), compat smoke tests (TESTING)"
+        }
+      ],
+      "notes": "Phase 5 pre-release (requested in pt110u): broader NeoForge support, compat patches and a compat report.\n\n**Highlights**\n- NeoForge 1.21.1: much broader API coverage (capabilities, item/fluid/energy handlers, menus, client registration events, attachments, persistent data, permissions, RegisterEvent, mod scan data, payloads), redirects for NeoForge-patched vanilla members, client-only member stripping on dedicated servers, jar-in-jar mods initialised, per-mod failure isolation.\n- Compat patches keyed on mod id + version: FerriteCore (NeoForge) and Sodium are blocked with a clear message.\n- Compat report in the Mods screen: loader, target version and status per converted mod; blocked mods listed with the reason.\n- API: `PlayerEvents.JOIN` now fires and `PlayerEvents.LEAVE` is new, on 1.20.1, 1.21.1 and 26.x (Python: `PLAYER_JOIN`, `PLAYER_LEAVE`).\n\n**Compatibility results** (client world + server smoke tests)\n\n| Mod | Loader | MC | Result | Notes |\n|---|---|---|---|---|\n| Chunky, Clumps, No Chat Reports, AppleSkin, Fast IP Ping, Packet Fixer | NeoForge | 1.21.1 | works | client world + dedicated server smoke |\n| Architectury, Cloth Config, Balm (+Kuma API), Searchables | NeoForge | 1.21.1 | works | libraries; Balm needed payload/creative-tab fixes |\n| Waystones, Gravestone, Iron Furnaces, Torchmaster, Nature's Compass, NetherPortalFix | NeoForge | 1.21.1 | works | client + server smoke; deeper gameplay not exhaustively tested |\n| Macaw's Bridges / Doors / Windows | NeoForge | 1.21.1 | works | content mods |\n| Lithium | NeoForge | 1.21.1 | works | loads; smoke only |\n| Jade | NeoForge | 1.21.1 | partial | loads; overlay theme is not loaded (NPE caught by Jade) |\n| JEI | NeoForge | 1.21.1 | fails cleanly | obfuscated KeyMapping construction with NeoForge key-conflict types |\n| Controlling | NeoForge | 1.21.1 | fails cleanly | mixin accessor targets NeoForge-patched `KeyBindsScreen` field |\n| Mouse Tweaks | NeoForge | 1.21.1 | fails cleanly | needs `Minecraft.getInstance()` during mod construction |\n| Comforts (+ SpectreLib) | NeoForge | 1.21.1 | fails | SpectreLib server configs not loaded; crashes on sleep/join. Parked |\n| Farmer's Delight | NeoForge | 1.21.1 | fails cleanly | NeoForge-patched `FenceGateBlock(Properties, SoundEvent, SoundEvent)` constructor |\n| FerriteCore | NeoForge | 1.21.1 | blocked (by design) | compat patch: use its Fabric build |\n| Sodium | any | any | blocked (by design) | compat patch: not supported yet |\n| Chunky, Clumps, No Chat Reports, AppleSkin, Fast IP Ping, FerriteCore, Packet Fixer | Forge | 1.20.1 | works | client world + server smoke |\n| Chunky, Clumps, No Chat Reports, AppleSkin, Fast IP Ping, FerriteCore, Krypton, Lithium, Packet Fixer, ThreadTweak | Fabric | 1.21.1 | works | client world smoke (Fabric API jar is skipped; Keystone provides it) |\n\nCaveats: pre-release. Results come from smoke tests, not long play sessions. Third-party mods are not included; install your own copies.",
+      "notesOverride": "Phase 5 pre-release: broader NeoForge support, compat patches and a compat report.\n\n**Highlights**\n- NeoForge 1.21.1: much broader API coverage (capabilities, item/fluid/energy handlers, menus, client registration events, attachments, persistent data, permissions, RegisterEvent, mod scan data, payloads), redirects for NeoForge-patched vanilla members, client-only member stripping on dedicated servers, jar-in-jar mods initialised, per-mod failure isolation.\n- Compat patches keyed on mod id + version: FerriteCore (NeoForge) and Sodium are blocked with a clear message.\n- Compat report in the Mods screen: loader, target version and status per converted mod; blocked mods listed with the reason.\n- API: `PlayerEvents.JOIN` now fires and `PlayerEvents.LEAVE` is new, on 1.20.1, 1.21.1 and 26.x (Python: `PLAYER_JOIN`, `PLAYER_LEAVE`).\n\n**Compatibility results** (client world + server smoke tests)\n\n| Mod | Loader | MC | Result | Notes |\n|---|---|---|---|---|\n| Chunky, Clumps, No Chat Reports, AppleSkin, Fast IP Ping, Packet Fixer | NeoForge | 1.21.1 | works | client world + dedicated server smoke |\n| Architectury, Cloth Config, Balm (+Kuma API), Searchables | NeoForge | 1.21.1 | works | libraries; Balm needed payload/creative-tab fixes |\n| Waystones, Gravestone, Iron Furnaces, Torchmaster, Nature's Compass, NetherPortalFix | NeoForge | 1.21.1 | works | client + server smoke; deeper gameplay not exhaustively tested |\n| Macaw's Bridges / Doors / Windows | NeoForge | 1.21.1 | works | content mods |\n| Lithium | NeoForge | 1.21.1 | works | loads; smoke only |\n| Jade | NeoForge | 1.21.1 | partial | loads; overlay theme is not loaded (NPE caught by Jade) |\n| JEI | NeoForge | 1.21.1 | fails cleanly | obfuscated KeyMapping construction with NeoForge key-conflict types |\n| Controlling | NeoForge | 1.21.1 | fails cleanly | mixin accessor targets NeoForge-patched `KeyBindsScreen` field |\n| Mouse Tweaks | NeoForge | 1.21.1 | fails cleanly | needs `Minecraft.getInstance()` during mod construction |\n| Comforts (+ SpectreLib) | NeoForge | 1.21.1 | fails | SpectreLib server configs not loaded; crashes on sleep/join. Parked |\n| Farmer's Delight | NeoForge | 1.21.1 | fails cleanly | NeoForge-patched `FenceGateBlock(Properties, SoundEvent, SoundEvent)` constructor |\n| FerriteCore | NeoForge | 1.21.1 | blocked (by design) | compat patch: use its Fabric build |\n| Sodium | any | any | blocked (by design) | compat patch: not supported yet |\n| Chunky, Clumps, No Chat Reports, AppleSkin, Fast IP Ping, FerriteCore, Packet Fixer | Forge | 1.20.1 | works | client world + server smoke |\n| Chunky, Clumps, No Chat Reports, AppleSkin, Fast IP Ping, FerriteCore, Krypton, Lithium, Packet Fixer, ThreadTweak | Fabric | 1.21.1 | works | client world smoke (Fabric API jar is skipped; Keystone provides it) |\n\nCaveats: pre-release. Results come from smoke tests, not long play sessions. Third-party mods are not included; install your own copies."
+    },
+    {
+      "tag": "v0.1.0-dev3",
+      "name": "Python mods",
+      "githubName": "Keystone 0.1.0-dev3: Python mods",
+      "publishedAt": "2026-11-01T15:37:01Z",
+      "stage": "Early dev build",
+      "prerelease": true,
+      "summary": "Python mods arrive: mods written in Python 3.11 run on GraalPy on Minecraft 26.3, 1.21.1 and 1.20.1, from the same jar.",
+      "description": "The Phase 4 development build added Python mods. Mods written in Python 3.11 run on GraalPy 24.2.2 Community on Minecraft 26.3, 1.21.1 and 1.20.1, and the same jar works on all three. A Pythonic keystone package covers items, blocks, food, tabs, events, commands, config, packets and logging, and Python code can also call Java directly. GraalPy is not bundled: it is downloaded from Maven Central the first time a Python mod loads, checked by SHA-256 and cached.",
+      "minecraft": [
+        "26.3",
+        "1.21.1",
+        "1.20.1"
+      ],
+      "previous": "v0.1.0-dev2",
+      "url": "https://github.com/Oscarletics/Keystone-Loader/releases/tag/v0.1.0-dev3",
+      "commit": "e852afe",
+      "assets": [
+        {
+          "name": "glowberries-0.1.0-SNAPSHOT.jar",
+          "size": 21791,
+          "sha256": "70f6ffa19b454a39fa65eeea4b0c34726bab8980cbf44f770fee0312ffd6c348"
+        },
+        {
+          "name": "Keystone-1.20.1-prism-python.zip",
+          "size": 1976720,
+          "sha256": "1283b0473ee24f23fa78fc35931d34e8206204e89d65442d0ade100ddd2f46d9"
+        },
+        {
+          "name": "Keystone-1.20.1-prism.zip",
+          "size": 1968439,
+          "sha256": "dae5c919e9dd6a721936d014ee95885d3f9ccd0e9adf035688ff1b7fd4a7d27f"
+        },
+        {
+          "name": "Keystone-1.20.1-server.zip",
+          "size": 3119155,
+          "sha256": "8813ced7d2bbbb6ac0d249a23968dcbb29f10d5bd4327446af6d62202db2682e"
+        },
+        {
+          "name": "Keystone-1.21.1-prism-python.zip",
+          "size": 1975072,
+          "sha256": "3d34725c80abe5ab21dbcb87c4bbfa64e646ab8a567fa9cf3c2022c8cf0107a8"
+        },
+        {
+          "name": "Keystone-1.21.1-prism.zip",
+          "size": 1966791,
+          "sha256": "1a7aef78587c1e929b37323aaccd680afb0c204e95927106b0dfeccacfaec27e"
+        },
+        {
+          "name": "Keystone-1.21.1-server.zip",
+          "size": 3119150,
+          "sha256": "15a6d18877dac19b25551156605feb509ffbb294f76f49570f17a549ba949437"
+        },
+        {
+          "name": "Keystone-26.3-prism-python.zip",
+          "size": 1994089,
+          "sha256": "79591ded643778636a15660d095ca46521da677f34fa3f50c4f8824eedc4209f"
+        },
+        {
+          "name": "Keystone-26.3-prism.zip",
+          "size": 1985808,
+          "sha256": "e003cba38343e05b900b52b5438f9bfd413ae2c335bcad1674cc414bc9c12c63"
+        },
+        {
+          "name": "Keystone-26.3-server.zip",
+          "size": 3119152,
+          "sha256": "579900d2c49b612d548d58215ef4776eabd9cd70f3ca56587e08ac0d32edadeb"
+        },
+        {
+          "name": "Keystone-Installer-0.1.0-SNAPSHOT.exe",
+          "size": 13383168,
+          "sha256": "8fc39b03942eff4de8ba05d436a3c131965f88c8a01716a35b52d0f0dcbcdda5"
+        },
+        {
+          "name": "keystone-installer-0.1.0-SNAPSHOT.jar",
+          "size": 3141734,
+          "sha256": "bec9705eaae5633906cadaae7ee40c9e53620bda8eaa648e80f979ada7370092"
+        },
+        {
+          "name": "pythonberries-0.1.0-SNAPSHOT.jar",
+          "size": 14355,
+          "sha256": "c20375a2556473f1360554124588be9f9ad9c43f9a6b1ac6f4a3f7e2ffe3ba5e"
+        }
+      ],
+      "commits": [
+        {
+          "sha": "cb8a63d",
+          "date": "2026-11-01",
+          "subject": "docs: record Oscar's dev2 test (same jar works on 26.3 and 1.21.1)"
+        },
+        {
+          "sha": "9b1c394",
+          "date": "2026-11-01",
+          "subject": "Phase 4: Python mods via GraalPy (keystone-python bridge, lazy verified runtime download, py: entrypoints, Python Berries example, server smoke tests)"
+        },
+        {
+          "sha": "53b6227",
+          "date": "2026-11-01",
+          "subject": "Client smoke tests for Python Berries on 26.3, 1.21.1 and 1.20.1; screenshots; cleaner Python tracebacks"
+        },
+        {
+          "sha": "d4a5ee5",
+          "date": "2026-11-01",
+          "subject": "Gradle plugin packs src/main/python and puts keystone-python on the run class path; Python mod template"
+        },
+        {
+          "sha": "70aeac2",
+          "date": "2026-11-01",
+          "subject": "Installers, server zips and Prism instances ship keystone-python; --python-example option and prism-python zips"
+        },
+        {
+          "sha": "e852afe",
+          "date": "2026-11-01",
+          "subject": "Docs: PYTHON_MODS.md, Python in README, TESTING, ROADMAP, MOD_FORMAT, API"
+        }
+      ],
+      "notes": "Development pre-release (owner request pt105u: \"Tested it and the same jar works in 1.21.1 and 26.3! You can start with the python mods.\")\n\n## New: Python mods (phase 4)\n- Write mods in Python 3.11 with `\"main\": \"py:mymod.main:init\"`. They run on GraalPy 24.2.2 Community (UPL) on **Minecraft 26.3, 1.21.1 and 1.20.1**, and the same jar works on all three.\n- A Pythonic `keystone` package covers items, blocks, food, tabs, events, commands, config, packets and logging, and Python code can also call Java directly.\n- Python tracebacks appear on the error screen (short form) and in the log and crash report (full).\n- **GraalPy is not bundled.** It is about 198 MB, so it is downloaded from Maven Central the first time a Python mod loads, checked by SHA-256, and cached in `~/.keystone/cache`. Without Python mods nothing is downloaded. Offline installs can use `-Dkeystone.graalpyDir`.\n- Startup cost: about 3 s per launch when a Python mod is present (context start), plus the one-time download.\n- Example mod **Python Berries** (`pythonberries-0.1.0-SNAPSHOT.jar`), a Python mod template, and Gradle plugin support (`src/main/python`).\n- Guide: [docs/PYTHON_MODS.md](https://github.com/Oscarletics/Keystone-Loader/blob/main/docs/PYTHON_MODS.md)\n\n## Files\n| File | Use |\n|---|---|\n| `Keystone-Installer-0.1.0-SNAPSHOT.exe` / `keystone-installer-0.1.0-SNAPSHOT.jar` | Installer (new option: \"Include the Python Berries example mod\" / `--python-example`) |\n| `Keystone-<mc>-prism.zip` | Prism instance with Glow Berries |\n| `Keystone-<mc>-prism-python.zip` | Prism instance with Glow Berries + Python Berries |\n| `Keystone-<mc>-server.zip` | Server folder with both example mods |\n| `glowberries-*.jar`, `pythonberries-*.jar` | Example mods |\n\nTested: server and client-world smoke tests pass on 26.3, 1.21.1 and 1.20.1 with both mods, and an installer-made 1.20.1 server ran Python Berries. Details are in docs/TESTING.md.",
+      "notesOverride": "Development pre-release.\n\n## New: Python mods (phase 4)\n- Write mods in Python 3.11 with `\"main\": \"py:mymod.main:init\"`. They run on GraalPy 24.2.2 Community (UPL) on **Minecraft 26.3, 1.21.1 and 1.20.1**, and the same jar works on all three.\n- A Pythonic `keystone` package covers items, blocks, food, tabs, events, commands, config, packets and logging, and Python code can also call Java directly.\n- Python tracebacks appear on the error screen (short form) and in the log and crash report (full).\n- **GraalPy is not bundled.** It is about 198 MB, so it is downloaded from Maven Central the first time a Python mod loads, checked by SHA-256, and cached in `~/.keystone/cache`. Without Python mods nothing is downloaded. Offline installs can use `-Dkeystone.graalpyDir`.\n- Startup cost: about 3 s per launch when a Python mod is present (context start), plus the one-time download.\n- Example mod **Python Berries** (`pythonberries-0.1.0-SNAPSHOT.jar`), a Python mod template, and Gradle plugin support (`src/main/python`).\n- Guide: [docs/PYTHON_MODS.md](https://github.com/Oscarletics/Keystone-Loader/blob/main/docs/PYTHON_MODS.md)\n\n## Files\n| File | Use |\n|---|---|\n| `Keystone-Installer-0.1.0-SNAPSHOT.exe` / `keystone-installer-0.1.0-SNAPSHOT.jar` | Installer (new option: \"Include the Python Berries example mod\" / `--python-example`) |\n| `Keystone-<mc>-prism.zip` | Prism instance with Glow Berries |\n| `Keystone-<mc>-prism-python.zip` | Prism instance with Glow Berries + Python Berries |\n| `Keystone-<mc>-server.zip` | Server folder with both example mods |\n| `glowberries-*.jar`, `pythonberries-*.jar` | Example mods |\n\nTested: server and client-world smoke tests pass on 26.3, 1.21.1 and 1.20.1 with both mods, and an installer-made 1.20.1 server ran Python Berries. Details are in docs/TESTING.md."
+    },
+    {
+      "tag": "v0.1.0-dev2",
+      "name": "One jar on 26.3, 1.21.1 and 1.20.1",
+      "githubName": "Keystone 0.1.0-dev2: one jar on 26.3, 1.21.1 and 1.20.1",
+      "publishedAt": "2026-11-01T14:59:50Z",
+      "stage": "Early dev build",
+      "prerelease": true,
+      "summary": "One mod jar on three Minecraft versions: the byte-identical Glow Berries jar passed the server and client smoke tests on 26.3, 1.21.1 and 1.20.1.",
+      "description": "The Phase 3 development build: one mod jar on three Minecraft versions. It added the 1.21.1 and 1.20.1 adapters, with the loader picking the adapter that matches the game version, and let the installers choose the version. On 1.21.1 and 1.20.1, Keystone downloads Mojang's official mappings on first launch and remaps the game locally, so nothing from Minecraft is redistributed.",
+      "minecraft": [
+        "26.3",
+        "1.21.1",
+        "1.20.1"
+      ],
+      "previous": "v0.1.0-dev1",
+      "url": "https://github.com/Oscarletics/Keystone-Loader/releases/tag/v0.1.0-dev2",
+      "commit": "b0b5386",
+      "assets": [
+        {
+          "name": "glowberries-0.1.0-SNAPSHOT.jar",
+          "size": 22765,
+          "sha256": "9ab667eb0a329b67a2ae90272c2f4b5cb0ae0d143cae33f6f5a0085aac9b5330"
+        },
+        {
+          "name": "Keystone-1.20.1-prism.zip",
+          "size": 1957573,
+          "sha256": "f4dff98cce712d35f5758e5c086e402696fe871ebeeea67de3beb3574aa710c8"
+        },
+        {
+          "name": "Keystone-1.20.1-server.zip",
+          "size": 3066161,
+          "sha256": "62d35c02a06569f7f8bde7e4cc5edb2eb8ba6c15570da267fcf0aca1eee1d3f8"
+        },
+        {
+          "name": "Keystone-1.21.1-prism.zip",
+          "size": 1955892,
+          "sha256": "88621f12c527bbbcbc28050244e5ccb04468fb163d193b7402ee6898a53ee88d"
+        },
+        {
+          "name": "Keystone-1.21.1-server.zip",
+          "size": 3066156,
+          "sha256": "e574976dca2565124410665932ea70b124d2c9784303a71a54b5bfcc70566393"
+        },
+        {
+          "name": "Keystone-26.3-prism.zip",
+          "size": 1955176,
+          "sha256": "d94581fb7a04534d8b4736d531e8d5ce89a7e4cadb69f38b1e8c2999b6b725af"
+        },
+        {
+          "name": "Keystone-26.3-server.zip",
+          "size": 3066158,
+          "sha256": "8b6326ec5813a671f64e302755664c1b6121f14cb9d91ee900095b9227403a8d"
+        },
+        {
+          "name": "Keystone-Installer-0.1.0-SNAPSHOT.exe",
+          "size": 13325824,
+          "sha256": "4bb92f97a7444929cebb478faba7010803c0ba0dfe8cab86afdbf6385c434932"
+        },
+        {
+          "name": "keystone-installer-0.1.0-SNAPSHOT.jar",
+          "size": 3096231,
+          "sha256": "fd821aee0b78e45a582ca39dd184e9d7539f13b1b8500803c12945166eb048aa"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 856,
+          "sha256": "820d108abea530ee870c1044ced7a3871ab3975c78c9b5134cf4fa57eb4e3dfc"
+        }
+      ],
+      "commits": [
+        {
+          "sha": "8e33838",
+          "date": "2026-11-01",
+          "subject": "Windows: single-file exe (Go launcher embedding a jlinked runtime + jar, reproducible) replaces the app zip; docs"
+        },
+        {
+          "sha": "3906254",
+          "date": "2026-11-01",
+          "subject": "Windows installer: native Win32 app in Go (no Java), same install logic as the jar with comparison tests, log file; docs"
+        },
+        {
+          "sha": "88d727d",
+          "date": "2026-11-01",
+          "subject": "docs: README reflects current state"
+        },
+        {
+          "sha": "69270e4",
+          "date": "2026-11-01",
+          "subject": "docs: README: Windows installer tested on real Windows; Norton flags it (unsigned)"
+        },
+        {
+          "sha": "fc8c15c",
+          "date": "2026-11-01",
+          "subject": "Loader: pick the adapter by game version, remap obfuscated Minecraft to Mojang names at launch; 1.21.1 adapter (server passes smoke test); authors: Oscar (Oscarletics), Grok Bot"
+        },
+        {
+          "sha": "f06864f",
+          "date": "2026-11-01",
+          "subject": "runClient for obfuscated versions (Prism-style class path with every adapter); 1.21.1 client smoke tests pass"
+        },
+        {
+          "sha": "7045f89",
+          "date": "2026-11-01",
+          "subject": "Add keystone-adapter-1201 (Minecraft 1.20.1, Java 17); 26x runClient task"
+        },
+        {
+          "sha": "fe438cc",
+          "date": "2026-11-01",
+          "subject": "Installers: Minecraft 26.3, 1.21.1 and 1.20.1 with the right Java for each"
+        },
+        {
+          "sha": "b0b5386",
+          "date": "2026-11-01",
+          "subject": "Server zips for every version; docs for phase 3 (one jar on 26.3, 1.21.1, 1.20.1)"
+        }
+      ],
+      "notes": "Development pre-release for Phase 3: **one mod jar on three Minecraft versions.**\n\nThe byte-identical Glow Berries jar (`glowberries-0.1.0-SNAPSHOT.jar`, SHA-256 `9ab667eb0a329b67a2ae90272c2f4b5cb0ae0d143cae33f6f5a0085aac9b5330`) passes the dedicated-server and client smoke tests (title screen, Mods screen, singleplayer world with handshake, packets, models, loot and recipes) on:\n\n| Minecraft | Java | Prism | Server |\n|---|---|---|---|\n| 26.3 | 25 | `Keystone-26.3-prism.zip` | `Keystone-26.3-server.zip` |\n| 1.21.1 | 21 | `Keystone-1.21.1-prism.zip` | `Keystone-1.21.1-server.zip` |\n| 1.20.1 | 17 | `Keystone-1.20.1-prism.zip` | `Keystone-1.20.1-server.zip` |\n\nThe installers (`Keystone-Installer-0.1.0-SNAPSHOT.exe` for Windows, `keystone-installer-0.1.0-SNAPSHOT.jar` for any OS with Java 8+) now let you pick the version (`--minecraft` on the command line).\n\n**What's new**\n- 1.21.1 and 1.20.1 adapters with all features: registries, commands, events, config, resource/data packs, networking and the join handshake, client init, the Mods screen, the error screen and Mixin.\n- The loader picks the adapter that matches the game version.\n- On 1.21.1 and 1.20.1, Keystone downloads Mojang's official mappings on first launch and remaps the game locally. Nothing from Minecraft is redistributed.\n- Version overlays (`mc1_21_1/`, `mc1_20_1/`) let one jar carry data in each version's format.\n\n**Caveats**\n- These are development builds. The exe is not code-signed, so Norton and SmartScreen may warn about it.\n- The first launch on 1.21.1 or 1.20.1 needs internet to download the mappings.\n- The automated tests don't cover sounds or a real Microsoft-account login.\n\n`SHA256SUMS.txt` lists the hash of every file."
+    },
+    {
+      "tag": "v0.1.0-dev1",
+      "name": "Dev build 1 (26.3)",
+      "githubName": "Keystone 0.1.0 dev build 1 (26.3)",
+      "publishedAt": "2026-11-01T13:38:53Z",
+      "stage": "Early dev build",
+      "prerelease": true,
+      "summary": "The first development test build of Keystone, for Minecraft 26.3, with the Windows and Java installers, a Prism Launcher instance and a dedicated server folder.",
+      "description": "The first development test build of Keystone 0.1.0-SNAPSHOT, for Minecraft 26.3. It shipped the Windows installer (a native app that needs no Java) and the Java installer for macOS, Linux and Windows, plus a Prism Launcher instance and a dedicated server folder. The Windows exe was unsigned and had only been tested under Wine at this point.",
+      "minecraft": [
+        "26.3"
+      ],
+      "previous": null,
+      "url": "https://github.com/Oscarletics/Keystone-Loader/releases/tag/v0.1.0-dev1",
+      "commit": "54281cc",
+      "assets": [
+        {
+          "name": "Keystone-26.3-prism.zip",
+          "size": 1924584,
+          "sha256": "50506b9878487b44e9c3166f0651ebd4a158ada3e36841ae85f6e41f3812fa37"
+        },
+        {
+          "name": "Keystone-26.3-server.zip",
+          "size": 2872687,
+          "sha256": "9b010d80d54251125d2ef40d52a1c2b697020a8e4b120585ceaca4ac09968a57"
+        },
+        {
+          "name": "Keystone-Installer-0.1.0-SNAPSHOT.exe",
+          "size": 13110784,
+          "sha256": "ae8b658963de69ed467b1963f155820419c7b13176dcc1d9846f16d0d9e3bfcb"
+        },
+        {
+          "name": "keystone-installer-0.1.0-SNAPSHOT.jar",
+          "size": 2903779,
+          "sha256": "6fac1bf44cf1972d1ff99a6d4a8fc6404527352caf08ba8e82be8c6195974ca9"
+        }
+      ],
+      "commits": [
+        {
+          "sha": "31809b0",
+          "date": "2026-11-01",
+          "subject": "Initial planning and design docs"
+        },
+        {
+          "sha": "b3801a2",
+          "date": "2026-11-01",
+          "subject": "docs: verify facts (Java versions, mappings licence, GraalPy, Sinytra) and name bootstrap"
+        },
+        {
+          "sha": "82f99f1",
+          "date": "2026-11-01",
+          "subject": "build: Gradle multi-project + wrapper; keystone-api Java 8 stable API (core, registries, blocks, items, events, world, config, logging, networking/commands skeleton)"
+        },
+        {
+          "sha": "0398d52",
+          "date": "2026-11-01",
+          "subject": "manifest: keystone.mod.json JSON schema, parser/validator, version ranges, load checks + tests"
+        },
+        {
+          "sha": "50c8587",
+          "date": "2026-11-01",
+          "subject": "checker: keystone-check CLI (manifest validation, API-only bytecode scan, Java 8 target check) + tests"
+        },
+        {
+          "sha": "a864dad",
+          "date": "2026-11-01",
+          "subject": "examples: glowberries Java mod + Python sketch, checked by keystone-check; docs synced with Phase 1 code"
+        },
+        {
+          "sha": "ef29305",
+          "date": "2026-11-01",
+          "subject": "licence: LGPL-3.0 (LICENSE, COPYING, COPYING.LESSER); record decisions in ROADMAP"
+        },
+        {
+          "sha": "10f1a10",
+          "date": "2026-11-01",
+          "subject": "loader: KeystoneLauncher, child-first transforming class loader, ClassTransformer SPI, mod discovery + tests; Gradle 9.2.0"
+        },
+        {
+          "sha": "07b35ce",
+          "date": "2026-11-01",
+          "subject": "26.x: adapter (download from Mojang manifest, compile vs official jar, ASM hooks), headless server boot with example mod; VERSIONS_26X.md plan"
+        },
+        {
+          "sha": "a71fdc2",
+          "date": "2026-11-01",
+          "subject": "Config files on disk: TOML-subset ConfigFile with ranges, comments and tests"
+        },
+        {
+          "sha": "7aa2ef9",
+          "date": "2026-11-01",
+          "subject": "26.x: real registrations (blocks, block items, food, creative tabs), Brigadier commands, ItemStack/Player/World wrappers, block-break hook, on-disk config, in-game smoke test"
+        },
+        {
+          "sha": "a0ebd8b",
+          "date": "2026-11-01",
+          "subject": "docs: 26.x registration proof log"
+        },
+        {
+          "sha": "b9f6e25",
+          "date": "2026-11-01",
+          "subject": "Prism Launcher instance packaging (prismInstance), launcher classpath/client-main fallback, TESTING.md, client bootstrap plan"
+        },
+        {
+          "sha": "9c88bbf",
+          "date": "2026-11-01",
+          "subject": "Keystone is the final name; record Oscar's successful Prism test; loader: client entrypoints (initClientMods)"
+        },
+        {
+          "sha": "0d54c0d",
+          "date": "2026-11-01",
+          "subject": "26.x: mod jars load as built-in packs (assets + data), client entrypoints and correct side, client hooks + client smoke test; glowberries gets textures, models, lang, loot table and recipes"
+        },
+        {
+          "sha": "da3a697",
+          "date": "2026-11-01",
+          "subject": "26.x client: smoke test runs commands server-side with op, screenshot proof; TESTING.md update"
+        },
+        {
+          "sha": "17b239f",
+          "date": "2026-11-01",
+          "subject": "Mixin support: Keystone Mixin service on sponge-mixin 0.8.7, manifest 'mixins' + direct[].mixins, keystone-check treats mixin packages as direct code; example ServerTickMixin verified on 26.3 server; manifest description/icon accessors"
+        },
+        {
+          "sha": "f86e52d",
+          "date": "2026-11-01",
+          "subject": "Networking API (typed packets over custom payloads), Keystone join handshake, brand mixins; adapter's new hooks are Mixins; example ping/status packets; client smoke checks round trip"
+        },
+        {
+          "sha": "cc98b72",
+          "date": "2026-11-01",
+          "subject": "Handshake proof: vanilla client and mismatched-mod client get clear disconnect screens; smoke test screenshots disconnect screens"
+        },
+        {
+          "sha": "2188022",
+          "date": "2026-11-01",
+          "subject": "Player polish: Mods screen + title button, Keystone branding, friendly error screen and keystone crash report, slf4j logging"
+        },
+        {
+          "sha": "7547afa",
+          "date": "2026-11-01",
+          "subject": "Dev kit: dev.keystone.mod Gradle plugin (runClient/runServer/keystoneCheck), mod template, mavenLocal publishing, javadocAll, FIRST_MOD guide; quieter JVM warnings"
+        },
+        {
+          "sha": "cdd4c10",
+          "date": "2026-11-01",
+          "subject": "Keystone installer (Swing GUI + CLI, official launcher/Prism/server, Launch4j .exe), server zip, docs: TESTING, FIRST_MOD, ROADMAP (Fabric -> phase 5), COMPAT, README"
+        },
+        {
+          "sha": "0d0d1b2",
+          "date": "2026-11-01",
+          "subject": "Installer: FlatLaf UI with tabs, version list, Java check, example mod option, progress and success page"
+        },
+        {
+          "sha": "54281cc",
+          "date": "2026-11-01",
+          "subject": "Windows build: jpackage-style app zip (jlink runtime, stock launcher, icon + version info) replaces Launch4j; docs and screenshots"
+        }
+      ],
+      "notes": "Development test build of Keystone 0.1.0-SNAPSHOT for Minecraft 26.3. **Not code-signed.**\n\n**Downloads**\n- `Keystone-Installer-0.1.0-SNAPSHOT.exe`: Windows installer. It's a native Windows app (Go, about 13 MB) and needs no Java to run. It installs into the Minecraft Launcher (adds a profile), creates a Prism Launcher instance or a Prism import zip, or sets up a dedicated server (downloaded from Mojang, SHA-1 checked). It can also add the Glow Berries example mod. Command-line flags work too (`--help`). If something goes wrong, please send `%LOCALAPPDATA%\\Keystone\\installer.log`.\n- `keystone-installer-0.1.0-SNAPSHOT.jar`: the same installer for macOS, Linux or Windows with Java 8+ (double-click or `java -jar`).\n- `Keystone-26.3-prism.zip`: a Prism Launcher instance; import it with Add Instance > Import.\n- `Keystone-26.3-server.zip`: a dedicated server folder; run `start.sh` / `start.bat` with Java 25.\n\nPlaying needs Java 25. The Minecraft Launcher brings its own.\n\n**Notes**\n- The exe is new and unsigned, so Windows SmartScreen or Norton may still show a reputation warning (\"unrecognized app\") until it's signed. It has no packer and doesn't unpack or run other programs.\n- The exe has only been tested under Wine so far, not on real Windows."
+    }
+  ],
+  "source": "https://github.com/Oscarletics/Keystone-Loader/releases"
+}
