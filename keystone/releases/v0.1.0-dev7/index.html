@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>v0.1.0-dev7 · JEI + Farmer's Delight on NeoForge 1.21.1, enum extensions · Keystone releases</title>
+<meta name="description" content="JEI and Farmer's Delight on NeoForge 1.21.1 now work, checked with automated probes and real-input QA, plus generic NeoForge enum extension support.">
+<meta name="theme-color" content="#0b0d11" id="theme-color">
+<link rel="canonical" href="https://oscarletics.github.io/keystone/releases/v0.1.0-dev7/">
+<link rel="icon" href="../../assets/brand/favicon.ico" sizes="any">
+<link rel="icon" href="../../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/brand/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Keystone">
+<meta property="og:title" content="v0.1.0-dev7 · JEI + Farmer's Delight on NeoForge 1.21.1, enum extensions · Keystone releases">
+<meta property="og:description" content="JEI and Farmer's Delight on NeoForge 1.21.1 now work, checked with automated probes and real-input QA, plus generic NeoForge enum extension support.">
+<meta property="og:url" content="https://oscarletics.github.io/keystone/releases/v0.1.0-dev7/">
+<meta property="og:image" content="https://oscarletics.github.io/keystone/assets/brand/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="v0.1.0-dev7 · JEI + Farmer's Delight on NeoForge 1.21.1, enum extensions · Keystone releases">
+<meta name="twitter:description" content="JEI and Farmer's Delight on NeoForge 1.21.1 now work, checked with automated probes and real-input QA, plus generic NeoForge enum extension support.">
+<meta name="twitter:image" content="https://oscarletics.github.io/keystone/assets/brand/og-image.png">
+<script>(function(){try{var t=localStorage.getItem('ks-theme');if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.getElementById('theme-color')||document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='light'?'#faf6f1':'#0b0d11');}catch(e){document.documentElement.setAttribute('data-theme','dark');}document.documentElement.classList.add('js');})();</script>
+<link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../../index.html" aria-label="Keystone Loader, home"><span class="brand-mark wordmark" aria-hidden="true"><img class="brand-img light" src="../../assets/brand/keystone-wordmark.svg" width="107" height="32" alt=""><img class="brand-img dark" src="../../assets/brand/keystone-wordmark-dark.svg" width="107" height="32" alt=""></span><small>alpha</small></a>
+    <nav class="nav-links" aria-label="Main"><a href="../../index.html">Home</a><a href="../../features.html">Features</a><a href="../../downloads.html">Downloads</a><a href="../../docs/index.html">Docs</a><a href="../../releases/" aria-current="page">Releases</a><a href="../../roadmap.html">Roadmap</a><a href="../../about.html">About</a></nav>
+    <div class="nav-end">
+      <button class="search-btn" type="button" data-search aria-label="Search the docs"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span>Search</span><kbd>Ctrl K</kbd></button>
+      <button class="theme-btn" type="button" data-theme-toggle aria-label="Switch to light theme" title="Switch theme"><svg class="i sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg> <svg class="i moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><span class="visually-hidden">Toggle colour theme</span></button>
+      <a class="pill-gh" href="https://github.com/Oscarletics/Keystone-Loader" rel="noopener"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg><span>GitHub</span></a>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="phead rel-head"><div class="hero-bg"><div class="grid-px"></div></div><div class="wrap">
+<p class="rel-crumb"><a href="../">Releases</a> <span aria-hidden="true">/</span> <span>v0.1.0-dev7</span></p>
+<div class="rel-top"><span class="status dev">Early dev build</span><time datetime="2026-11-07">7 Nov 2026</time></div>
+<h1>JEI + Farmer's Delight on NeoForge 1.21.1, enum extensions</h1>
+<p class="rel-tag big"><code>v0.1.0-dev7</code> &middot; commit <a href="https://github.com/Oscarletics/Keystone-Loader/commit/2a3dd2a" rel="noopener"><code>2a3dd2a</code></a></p>
+<div class="cta rel-cta">
+<a class="btn primary" href="https://github.com/Oscarletics/Keystone-Loader/releases/tag/v0.1.0-dev7" rel="noopener"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg> View v0.1.0-dev7 on GitHub</a>
+<a class="btn ghost" href="#downloads"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg> Downloads</a>
+
+</div>
+</div></section><section class="s rel-about" id="about"><div class="wrap rel-grid">
+<div class="prose reveal"><h2 id="description">About this release<a class="anchor" href="#description" aria-label="Link to this section">#</a></h2><p>This development build got JEI and Farmer's Delight working on NeoForge 1.21.1, though not with full compatibility. JEI's recipe pages, search, tooltips and key binds work, as do Farmer's Delight's crops, cutting board and cooking pot. It also added generic support for NeoForge enum extensions. Some Farmer's Delight gaps remained, such as missing villager trades.</p></div>
+<aside class="rel-facts reveal" aria-label="Release facts"><dl>
+<dt>Version</dt><dd><code>v0.1.0-dev7</code></dd>
+<dt>Stage</dt><dd>Early dev build</dd>
+<dt>Released</dt><dd>7 Nov 2026</dd>
+<dt>Previous release</dt><dd><a href="../v0.1.0-dev6/">v0.1.0-dev6</a></dd>
+<dt>Supported Minecraft</dt><dd><ul class="rel-mc"><li>26.3</li><li>1.21.1</li><li>1.20.1</li></ul></dd>
+</dl></aside>
+</div></section><section class="s alt" id="changelog"><div class="wrap"><div class="prose rel-notes reveal">
+<h2 id="changelog-h">Changelog<a class="anchor" href="#changelog-h" aria-label="Link to this section">#</a></h2>
+<p class="rel-since">Changes since <a href="../v0.1.0-dev6/">v0.1.0-dev6</a> (26.x first-boot crash fix (No Chat Reports), access widener fixes), as described in this release's notes on GitHub.</p>
+<p><strong>Pre-release.</strong> JEI and Farmer&#39;s Delight on NeoForge 1.21.1. This is not full compatibility.</p>
+<h4 id="cl-new-since-dev6">New since dev6<a class="anchor" href="#cl-new-since-dev6" aria-label="Link to this section">#</a></h4>
+<ul>
+<li><strong>JEI on NeoForge 1.21.1:</strong> recipe pages, uses/recipes navigation, history, tag pages, search, hover tooltips, key binds.</li>
+<li><strong>Farmer&#39;s Delight on NeoForge 1.21.1:</strong> crops and rich soil, cutting board, cooking pot (screen, recipe book, cooking, steam, serving), skillet arm pose, cooking pot tooltips.</li>
+<li><strong>Generic NeoForge <code>enumextensions.json</code> / <code>EnumProxy</code> support:</strong> constants are added at class load, with explicit validation.</li>
+<li><strong>Menu extra data:</strong> one open-menu payload that works with integrated and dedicated servers.</li>
+<li><strong>Mod event subscribers:</strong> routed to the correct event bus.</li>
+<li><strong>Key mappings:</strong> key categories, and several mappings on one key.</li>
+<li><strong>NeoForge data-component <code>Supplier</code> overloads:</strong> a server crash when breaking a filled cooking pot is fixed.</li>
+</ul>
+<h4 id="cl-testing">Testing<a class="anchor" href="#cl-testing" aria-label="Link to this section">#</a></h4>
+<ul>
+<li><strong>Automated probes</strong> (scripted input in throwaway worlds; not manual play):<ul>
+<li>Integrated server: JEI+FD, and FD mixed with Fabric Sodium.</li>
+<li>A separate dedicated server with a client, joined twice.</li>
+<li>Fabric 1.21.1 and Forge 1.20.1 smoke tests.</li>
+</ul>
+</li>
+<li><strong>Real-input QA</strong> (Project Tester, Survival world): JEI screens, tooltips, key binds, cutting board, cooking pot GUI and cooking, recipe book tabs. Breaking a filled pot in Survival, picking it up, reading its tooltip, placing it and reopening it kept the meal.</li>
+</ul>
+<h4 id="cl-known-gaps-and-caveats">Known gaps and caveats<a class="anchor" href="#cl-known-gaps-and-caveats" aria-label="Link to this section">#</a></h4>
+<ul>
+<li><strong>Farmer&#39;s Delight:</strong><ul>
+<li>Villager trades are missing (the trade event is not posted).</li>
+<li>Some events are only emulated (crop growth, mob griefing, effect cures), not fully supported.</li>
+<li>The soup lines added through <code>ItemTooltipEvent</code> are missing.</li>
+<li>There is no tooltip wrapping, and the <code>RenderTooltipEvent</code> getters are not reached.</li>
+<li>Data-generation APIs are not provided.</li>
+</ul>
+</li>
+<li><strong>Accepted risk:</strong> in 2 of about 8 automated breaks of a filled cooking pot, a dropped item (the tomatoes once; the pot and the tomatoes once) was not where the test looked.<ul>
+<li>Server logging showed every drop spawned and none was destroyed; one case was normal auto-pickup.</li>
+<li>The other cases were not fully traced, so an occasional missing or displaced drop is unexplained but not proven to be data loss.</li>
+<li>The manual break/pickup/place cycle kept the meal.</li>
+</ul>
+</li>
+<li><strong>Sodium:</strong> supported through its <strong>Fabric</strong> build, alone or mixed with NeoForge mods. The native NeoForge Sodium build stays <strong>blocked</strong>.</li>
+<li><strong>Forge 1.20.1:</strong> basic content mods only.</li>
+<li><strong>26.x:</strong> NeoForge mods there are deferred.</li>
+<li><strong>Enum extensions:</strong> only enums implementing <code>IExtensibleEnum</code>, plus <code>RecipeBookType</code>, <code>RecipeBookCategories</code> and <code>ArmPose</code>. Client and server need the same mods.</li>
+<li><strong>Third-party mods:</strong> none are distributed. The only bundled mods are the Glow Berries and Python Berries examples.</li>
+</ul>
+
+<details class="rel-commits"><summary>17 commits since v0.1.0-dev6 <span>(merge commits not listed)</span></summary>
+<ol><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/cf03954" rel="noopener"><code>cf03954</code></a> <span>neoforge 1.21.1: custom ingredients and neoforge:conditions</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/fb25ce7" rel="noopener"><code>fb25ce7</code></a> <span>neoforge 1.21.1: global loot modifiers and loot conditions</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/77bdb72" rel="noopener"><code>77bdb72</code></a> <span>neoforge 1.21.1: screen/recipe client events, key mapping, item and model extensions (JEI runtime)</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/08a212f" rel="noopener"><code>08a212f</code></a> <span>neoforge 1.21.1: item/stack extensions, fluid stacks, recipe matcher, block-state ids, patched members</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/fa97089" rel="noopener"><code>fa97089</code></a> <span>test: opt-in JEI/Farmer's Delight feature probe (-Pkeystone.compatProbe=true)</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/ee6ba80" rel="noopener"><code>ee6ba80</code></a> <span>docs: JEI and Farmer's Delight status on NeoForge 1.21.1</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/a0f6490" rel="noopener"><code>a0f6490</code></a> <span>docs: JEI/FD feature probes and limits in TESTING.md</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/d5dfa65" rel="noopener"><code>d5dfa65</code></a> <span>test+docs: Sodium and chat-mod feature probes; NeoForge Sodium investigated and kept blocked</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/b0dc30f" rel="noopener"><code>b0dc30f</code></a> <span>Fix JEI hover crash: real tooltip path, input events, FD hooks and probes</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/a64d41d" rel="noopener"><code>a64d41d</code></a> <span>Route NeoForge subscriber listeners by event bus; fix cooking pot tooltip crash</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/7fef55f" rel="noopener"><code>7fef55f</code></a> <span>Order mod key categories so Controls &gt; Key Binds opens; key binds and chat key probes</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/01b1d3f" rel="noopener"><code>01b1d3f</code></a> <span>Fix JEI tag info crash and in-world mouse clicks; NeoForge API audit fixes and probes</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/1c807c6" rel="noopener"><code>1c807c6</code></a> <span>Send NeoForge menu extra data with the open itself; keep client payload order</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/e84c402" rel="noopener"><code>e84c402</code></a> <span>NeoForge enum extensions at class load; FD cooking pot screen, recipe book, skillet pose</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/7c983b9" rel="noopener"><code>7c983b9</code></a> <span>Map NeoForge Supplier overloads of DataComponentMap.Builder/DataComponentHolder; filled-pot survival break probe</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/2facaa9" rel="noopener"><code>2facaa9</code></a> <span>Filled-pot probe: count drops already auto-picked-up by the player</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/953f46c" rel="noopener"><code>953f46c</code></a> <span>docs: accepted unexplained occasional missing/displaced pot drops</span></li></ol>
+<p class="note-p"><a href="https://github.com/Oscarletics/Keystone-Loader/compare/v0.1.0-dev6...v0.1.0-dev7" rel="noopener">Compare v0.1.0-dev6...v0.1.0-dev7 on GitHub</a></p></details>
+</div></div></section><section class="s" id="downloads"><div class="wrap reveal">
+<h2 class="title" id="downloads-h">Downloads</h2>
+<p class="sub">13 files are attached to v0.1.0-dev7 on GitHub. This is an older release; the <a href="../v0.1.0-alpha.2/">latest release</a> is v0.1.0-alpha.2.</p>
+<ul class="rel-assets"><li><a href="https://github.com/Oscarletics/Keystone-Loader/releases/download/v0.1.0-dev7/glowberries-0.1.0-SNAPSHOT.jar" rel="noopener"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><code>glowberries-0.1.0-SNAPSHOT.jar</code></a><span>22 KB</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/releases/download/v0.1.0-dev7/Keystone-1.20.1-prism-python.zip" rel="noopener"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><code>Keystone-1.20.1-prism-python.zip</code></a><span>3.1 MB</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/releases/download/v0.1.0-dev7/Keystone-1.20.1-prism.zip" rel="noopener"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><code>Keystone-1.20.1-prism.zip</code></a><span>3.1 MB</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/releases/download/v0.1.0-dev7/Keystone-1.20.1-server.zip" rel="noopener"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><code>Keystone-1.20.1-server.zip</code></a><span>5.6 MB</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/releases/download/v0.1.0-dev7/Keystone-1.21.1-prism-python.zip" rel="noopener"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><code>Keystone-1.21.1-prism-python.zip</code></a><span>4.1 MB</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/releases/download/v0.1.0-dev7/Keystone-1.21.1-prism.zip" rel="noopener"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><code>Keystone-1.21.1-prism.zip</code></a><span>4.1 MB</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/releases/download/v0.1.0-dev7/Keystone-1.21.1-server.zip" rel="noopener"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><code>Keystone-1.21.1-server.zip</code></a><span>5.6 MB</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/releases/download/v0.1.0-dev7/Keystone-26.3-prism-python.zip" rel="noopener"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><code>Keystone-26.3-prism-python.zip</code></a><span>3.0 MB</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/releases/download/v0.1.0-dev7/Keystone-26.3-prism.zip" rel="noopener"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><code>Keystone-26.3-prism.zip</code></a><span>3.0 MB</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/releases/download/v0.1.0-dev7/Keystone-26.3-server.zip" rel="noopener"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><code>Keystone-26.3-server.zip</code></a><span>5.6 MB</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/releases/download/v0.1.0-dev7/Keystone-Installer-0.1.0-SNAPSHOT.exe" rel="noopener"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><code>Keystone-Installer-0.1.0-SNAPSHOT.exe</code></a><span>15.9 MB</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/releases/download/v0.1.0-dev7/keystone-installer-0.1.0-SNAPSHOT.jar" rel="noopener"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><code>keystone-installer-0.1.0-SNAPSHOT.jar</code></a><span>5.7 MB</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/releases/download/v0.1.0-dev7/pythonberries-0.1.0-SNAPSHOT.jar" rel="noopener"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><code>pythonberries-0.1.0-SNAPSHOT.jar</code></a><span>14 KB</span></li></ul>
+<div class="cta"><a class="btn ghost" href="https://github.com/Oscarletics/Keystone-Loader/releases/tag/v0.1.0-dev7" rel="noopener"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg> v0.1.0-dev7 on GitHub</a></div>
+</div></section><section class="s rel-pager-s"><div class="wrap"><nav class="pager" aria-label="Other releases">
+<a href="../v0.1.0-dev6/"><small>&larr; Older release</small>26.x first-boot crash fix (No Chat Reports), access widener fixes<br><code>v0.1.0-dev6</code></a>
+<a class="next" href="../v0.1.0-alpha.1/"><small>Newer release &rarr;</small>First alpha<br><code>v0.1.0-alpha.1</code></a>
+</nav>
+<nav class="related" aria-label="Related topics"><p class="related-h">Related topics</p><ul><li><a href="../../releases/">All releases <span aria-hidden="true">&rarr;</span></a></li><li><a href="../../downloads.html">Downloads <span aria-hidden="true">&rarr;</span></a></li><li><a href="../../roadmap.html">Roadmap <span aria-hidden="true">&rarr;</span></a></li><li><a href="../../docs/compat.html">Compatibility <span aria-hidden="true">&rarr;</span></a></li></ul></nav>
+</div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="../../index.html"><span class="brand-mark symbol" aria-hidden="true"><img class="brand-img light" src="../../assets/brand/keystone-symbol.svg" width="30" height="30" alt=""><img class="brand-img dark" src="../../assets/brand/keystone-symbol-dark.svg" width="30" height="30" alt=""></span><span>Keystone</span></a>
+        <p>A Minecraft mod loader written from scratch. Native mods run unchanged on every supported version; many Fabric, NeoForge and Forge mods load in a compatibility mode.</p>
+      </div>
+      <div><h4>Project</h4><ul>
+        <li><a href="../../features.html">Features</a></li><li><a href="../../downloads.html">Downloads</a></li><li><a href="../../releases/">Releases</a></li>
+        <li><a href="../../roadmap.html">Roadmap</a></li><li><a href="../../about.html">About</a></li></ul></div>
+      <div><h4>Docs</h4><ul>
+        <li><a href="../../docs/players.html">Player guide</a></li><li><a href="../../docs/first-mod.html">Your first mod</a></li>
+        <li><a href="../../docs/api.html">Keystone API</a></li><li><a href="../../docs/compat.html">Compatibility</a></li>
+        <li><a href="../../docs/faq.html">FAQ &amp; troubleshooting</a></li></ul></div>
+      <div><h4>Source</h4><ul>
+        <li><a href="https://github.com/Oscarletics/Keystone-Loader" rel="noopener">Repository</a></li>
+        <li><a href="https://github.com/Oscarletics/Keystone-Loader/releases" rel="noopener">Releases on GitHub</a></li>
+        <li><a href="https://github.com/Oscarletics/Keystone-Loader/blob/main/LICENSE" rel="noopener">LGPL-3.0 licence</a></li></ul></div>
+    </div>
+    <div class="legal">
+      <p>Keystone is licensed under the GNU LGPL v3.0. Developed by Oscar (Oscarletics) with Grok Bot. Minecraft is not affiliated with this project; Keystone never redistributes Minecraft code, mappings or third-party mods.</p>
+      <p>Content from the Keystone repository docs (v0.1.0-alpha.2, 20 Dec 2026)</p>
+    </div>
+  </div>
+</footer>
+<div class="search-modal" id="search" hidden role="dialog" aria-modal="true" aria-label="Search the docs">
+  <div class="search-box">
+    <div class="search-input"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input id="q" type="search" placeholder="Search the docs: install, Sodium, Python, config…" autocomplete="off" spellcheck="false" aria-label="Search query"><kbd>Esc</kbd></div>
+    <div class="search-results" id="results" aria-live="polite"></div>
+  </div>
+</div>
+<script>window.KS_ROOT="../../"</script>
+<script src="../../assets/js/search-index.js" defer></script>
+<script src="../../assets/js/site.js" defer></script>
+</body>
+</html>

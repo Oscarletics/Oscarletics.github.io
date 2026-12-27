@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>v0.1.0-alpha.2 · The API Update · Keystone releases</title>
+<meta name="description" content="A much larger Java and Python API (Stages 1–6), native mods on nine Minecraft versions, plus the Keystone Settings screen and opt-in local crash reports.">
+<meta name="theme-color" content="#0b0d11" id="theme-color">
+<link rel="canonical" href="https://oscarletics.github.io/keystone/releases/v0.1.0-alpha.2/">
+<link rel="icon" href="../../assets/brand/favicon.ico" sizes="any">
+<link rel="icon" href="../../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/brand/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Keystone">
+<meta property="og:title" content="v0.1.0-alpha.2 · The API Update · Keystone releases">
+<meta property="og:description" content="A much larger Java and Python API (Stages 1–6), native mods on nine Minecraft versions, plus the Keystone Settings screen and opt-in local crash reports.">
+<meta property="og:url" content="https://oscarletics.github.io/keystone/releases/v0.1.0-alpha.2/">
+<meta property="og:image" content="https://oscarletics.github.io/keystone/assets/brand/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="v0.1.0-alpha.2 · The API Update · Keystone releases">
+<meta name="twitter:description" content="A much larger Java and Python API (Stages 1–6), native mods on nine Minecraft versions, plus the Keystone Settings screen and opt-in local crash reports.">
+<meta name="twitter:image" content="https://oscarletics.github.io/keystone/assets/brand/og-image.png">
+<script>(function(){try{var t=localStorage.getItem('ks-theme');if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;var m=document.getElementById('theme-color')||document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='light'?'#faf6f1':'#0b0d11');}catch(e){document.documentElement.setAttribute('data-theme','dark');}document.documentElement.classList.add('js');})();</script>
+<link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../../index.html" aria-label="Keystone Loader, home"><span class="brand-mark wordmark" aria-hidden="true"><img class="brand-img light" src="../../assets/brand/keystone-wordmark.svg" width="107" height="32" alt=""><img class="brand-img dark" src="../../assets/brand/keystone-wordmark-dark.svg" width="107" height="32" alt=""></span><small>alpha</small></a>
+    <nav class="nav-links" aria-label="Main"><a href="../../index.html">Home</a><a href="../../features.html">Features</a><a href="../../downloads.html">Downloads</a><a href="../../docs/index.html">Docs</a><a href="../../releases/" aria-current="page">Releases</a><a href="../../roadmap.html">Roadmap</a><a href="../../about.html">About</a></nav>
+    <div class="nav-end">
+      <button class="search-btn" type="button" data-search aria-label="Search the docs"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span>Search</span><kbd>Ctrl K</kbd></button>
+      <button class="theme-btn" type="button" data-theme-toggle aria-label="Switch to light theme" title="Switch theme"><svg class="i sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg> <svg class="i moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><span class="visually-hidden">Toggle colour theme</span></button>
+      <a class="pill-gh" href="https://github.com/Oscarletics/Keystone-Loader" rel="noopener"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg><span>GitHub</span></a>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="phead rel-head"><div class="hero-bg"><div class="grid-px"></div></div><div class="wrap">
+<p class="rel-crumb"><a href="../">Releases</a> <span aria-hidden="true">/</span> <span>v0.1.0-alpha.2</span></p>
+<div class="rel-top"><span class="status warn">Alpha</span><span class="rel-latest">Latest</span><time datetime="2026-12-20">20 Dec 2026</time></div>
+<h1>The API Update</h1>
+<p class="rel-tag big"><code>v0.1.0-alpha.2</code> &middot; commit <a href="https://github.com/Oscarletics/Keystone-Loader/commit/2253266" rel="noopener"><code>2253266</code></a></p>
+<div class="cta rel-cta">
+<a class="btn primary" href="https://github.com/Oscarletics/Keystone-Loader/releases/tag/v0.1.0-alpha.2" rel="noopener"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg> View v0.1.0-alpha.2 on GitHub</a>
+<a class="btn ghost" href="#downloads"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg> Downloads</a>
+<a class="btn ghost" href="../../downloads.html">Install guide</a>
+</div>
+</div></section><section class="s rel-about" id="about"><div class="wrap rel-grid">
+<div class="prose reveal"><h2 id="description">About this release<a class="anchor" href="#description" aria-label="Link to this section">#</a></h2><p>The second alpha build, The API Update, expands the Keystone API for mod developers. Stages 1–6 add game events, custom blocks and block entities, menus, screens and HUD elements, tools, armour, sounds, particles and entities, saved data and config screens, data, worldgen and enchantments, in both Java and Python, with full Python parity. Native Keystone mods now run on nine Minecraft versions, including 26.1, 26.1.1, 26.1.2, 26.2, 26.4 and 26.4.1. It also adds the Keystone Settings screen and opt-in local crash reports, and fixes 26.x booting under Prism Launcher.</p></div>
+<aside class="rel-facts reveal" aria-label="Release facts"><dl>
+<dt>Version</dt><dd><code>v0.1.0-alpha.2</code></dd>
+<dt>Stage</dt><dd>Alpha</dd>
+<dt>Released</dt><dd>20 Dec 2026</dd>
+<dt>Previous release</dt><dd><a href="../v0.1.0-alpha.1/">v0.1.0-alpha.1</a></dd>
+<dt>Supported Minecraft</dt><dd><ul class="rel-mc"><li>26.4.1</li><li>26.4</li><li>26.3</li><li>26.2</li><li>26.1.2</li><li>26.1.1</li><li>26.1</li><li>1.21.1</li><li>1.20.1</li></ul></dd>
+</dl></aside>
+</div></section><section class="s alt" id="changelog"><div class="wrap"><div class="prose rel-notes reveal">
+<h2 id="changelog-h">Changelog<a class="anchor" href="#changelog-h" aria-label="Link to this section">#</a></h2>
+<p class="rel-since">Changes since <a href="../v0.1.0-alpha.1/">v0.1.0-alpha.1</a> (First alpha), as described in this release's notes on GitHub.</p>
+<p>This is the second alpha build of Keystone. It is <strong>alpha software</strong>: the API can still change, compatibility with other loaders is incomplete, and you should back up worlds before playing.</p>
+<p>Gradle artifacts are still named <code>0.1.0-SNAPSHOT</code>, as on earlier builds.</p>
+<p>Native Keystone mods (Java and Python) now run on <strong>nine Minecraft versions</strong>: <strong>26.4.1, 26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1</strong>, 1.21.1 and 1.20.1, on both the client and a dedicated server. The Fabric / NeoForge compatibility layer on the 26 line is still <strong>26.3 only</strong> (see Known caveats).</p>
+<h4 id="cl-highlights">Highlights<a class="anchor" href="#cl-highlights" aria-label="Link to this section">#</a></h4>
+<p><strong>Stages 1–6 API expansion (Java and Python)</strong></p>
+<ul>
+<li><strong>Stage 1:</strong> game events, custom blocks, block entities and block interactions.</li>
+<li><strong>Stage 2:</strong> custom menus, screens and HUD elements.</li>
+<li><strong>Stage 3:</strong> tools, armour, sounds, particles, status effects and key bindings (plus custom particle types).</li>
+<li><strong>Stage 4:</strong> custom entities, spawn eggs, simple AI, custom models, biomes and aimed throws.</li>
+<li><strong>Stage 5:</strong> saved data, a config screen and config sync.</li>
+<li><strong>Stage 6:</strong> data (recipes, tags, loot, advancements), worldgen, enchantments, client rendering hooks and cross-mod hooks.</li>
+<li>Commands, networking and configuration support across these stages.</li>
+<li><strong>Full Python parity:</strong> the Python API covers the same Stage 1–6 areas as the Java API. The Starloom example mod ships as Java and Python twins that showcase every area.</li>
+</ul>
+<p><strong>Minecraft version support</strong></p>
+<ul>
+<li>Added native Java and Python support for <strong>26.1, 26.1.1, 26.1.2 and 26.2</strong>, and for the newly released <strong>26.4 and 26.4.1</strong> (Java 25).</li>
+<li>Prism instance zips, Python Prism zips and dedicated-server zips are provided for all nine versions.</li>
+<li>The installer now defaults to <strong>Minecraft 26.4.1</strong>.</li>
+</ul>
+<p><strong>Fixes</strong></p>
+<ul>
+<li><strong>26.x Prism Launcher boot fix:</strong> Keystone now selects its own Mixin service, so 26.x boots under Prism Launcher on Java 25 instead of failing during Mixin initialisation.</li>
+<li><strong>1.21.1 converter warnings:</strong> bundled (nested) Fabric API jars and runtime interface injection are now recognised, so converting Sodium + Farmer&#39;s Delight on 1.21.1 no longer prints spurious warnings for them.</li>
+<li>The blocked-mod message for converted Fabric/NeoForge mods on 26.4 / 26.4.1 now correctly says they are not supported on that version yet.</li>
+</ul>
+<p><strong>Local crash reports and Keystone Settings</strong></p>
+<ul>
+<li><strong>Opt-in local crash reports</strong>, off by default (<code>crashReports.local</code> in <code>config/keystone.toml</code>). When enabled, Keystone saves a report with versions, Java/OS, loaded and converted mods, compatibility warnings and the stack trace to <code>keystone/crash-reports/</code> (keeping the newest 50, with home paths written as <code>~</code>). <strong>Export crash report</strong> copies the latest one to <code>keystone/crash-reports/export/keystone-crash-report-latest.txt</code>. Reports stay on your computer; nothing is uploaded.</li>
+<li><strong>New Keystone Settings screen</strong> (Mods &gt; Keystone Settings) on 1.20.1, 1.21.1 and all 26.x versions, with three tabs:<ul>
+<li><strong>Privacy &amp; Diagnostics:</strong> local crash report toggle and export.</li>
+<li><strong>Compatibility Cache:</strong> cache statistics and a safe <strong>Clear compatibility cache</strong> button (mappings, the remapped game and the Python runtime are kept).</li>
+<li><strong>Mods &amp; Info:</strong> versions, loaded mod counts, Java/OS and local update status.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Documentation</strong></p>
+<ul>
+<li>New comprehensive <a href="https://github.com/Oscarletics/Keystone-Loader/blob/v0.1.0-alpha.2/docs/JAVA_API_GUIDE.md" rel="noopener">Java API guide</a> and <a href="https://github.com/Oscarletics/Keystone-Loader/blob/v0.1.0-alpha.2/docs/PYTHON_API_GUIDE.md" rel="noopener">Python API guide</a> covering Stages 1–6.</li>
+</ul>
+<h4 id="cl-known-caveats">Known caveats<a class="anchor" href="#cl-known-caveats" aria-label="Link to this section">#</a></h4>
+<ul>
+<li><strong>Compatibility conversion on the 26 line is 26.3 only.</strong> Converted Fabric/NeoForge mods are refused with a clear message on 26.1, 26.1.1, 26.1.2, 26.2, 26.4 and 26.4.1; native Keystone mods work there.</li>
+<li>On 26.3, Sophisticated Backpacks Alchemy / Advanced Alchemy Upgrade icons still show a missing texture (names are correct), custom ingredients are not yet serialized through <code>Ingredient.CODEC</code> / <code>CONTENTS_STREAM_CODEC</code>, and some custom backpack models log <code>particle</code> texture-slot warnings.</li>
+<li>Farmer&#39;s Delight 1.21.1 still has gaps (some events only emulated, the block-break-progress mixin unsupported) and an accepted occasional missing/displaced cooking-pot drop. The native NeoForge Sodium build stays blocked; use the Fabric build.</li>
+<li>Forge 1.20.1 supports basic mods only.</li>
+<li>The API is not frozen and may change before Beta.</li>
+<li>Some docs in this tag (for example the README and roadmap) still describe the API update as unreleased; the release contents above are authoritative.</li>
+<li>The website has not been redeployed for this release yet.</li>
+</ul>
+<p>See <a href="https://github.com/Oscarletics/Keystone-Loader/blob/v0.1.0-alpha.2/docs/PLAYERS.md" rel="noopener">docs/PLAYERS.md</a>, <a href="https://github.com/Oscarletics/Keystone-Loader/blob/v0.1.0-alpha.2/docs/VERSIONS_26X.md" rel="noopener">docs/VERSIONS_26X.md</a> and <a href="https://github.com/Oscarletics/Keystone-Loader/blob/v0.1.0-alpha.2/docs/COMPAT.md" rel="noopener">docs/COMPAT.md</a> for details.</p>
+<h4 id="cl-downloads">Downloads<a class="anchor" href="#cl-downloads" aria-label="Link to this section">#</a></h4>
+<p>This release has <strong>7 assets</strong>:</p>
+<ul>
+<li><code>Keystone-Installer-0.1.0-SNAPSHOT.exe</code> — Windows installer. Installs Keystone for any of the 9 supported Minecraft versions directly (official Minecraft Launcher or Prism Launcher).</li>
+<li><code>keystone-installer-0.1.0-SNAPSHOT.jar</code> — cross-platform installer jar (needs Java). Also supports all 9 versions directly.</li>
+<li><code>Keystone-v0.1.0-alpha.2-prism-packs.zip</code> — all 18 Prism Launcher instance zips (standard and Python variants for each of the 9 versions).</li>
+<li><code>Keystone-v0.1.0-alpha.2-server-packs.zip</code> — all 9 dedicated-server zips, one per version.</li>
+<li><code>Keystone-v0.1.0-alpha.2-examples.zip</code> — the 4 example mods: Glow Berries, Python Berries, Starloom (Java) and Starloom (Python).</li>
+<li><code>Keystone-v0.1.0-alpha.2-core-jars.zip</code> — the 5 core jars: <code>keystone-api</code>, <code>keystone-loader</code> and the <code>keystone-adapter</code> jars for 26.x, 1.21.1 and 1.20.1.</li>
+<li><code>SHA256SUMS.txt</code> — SHA-256 checksums of the 6 files above.</li>
+</ul>
+<h4 id="cl-tested">Tested<a class="anchor" href="#cl-tested" aria-label="Link to this section">#</a></h4>
+<ul>
+<li>Project Tester <strong>PASS</strong> on <code>2253266</code>: 84/84 unit tests, package verification for all 9 versions, Go installer tests, 26.x Prism-style Java 25 launches, native Java and Python smokes on 26.4 / 26.4.1, blocked-mod checks, and interactive GUI checks of Keystone Settings and local crash reports on 26.4.1, 26.4, 26.3, 1.21.1 and 1.20.1.</li>
+<li>Verify downloads with <code>sha256sum -c SHA256SUMS.txt</code>.</li>
+</ul>
+
+<details class="rel-commits"><summary>32 commits since v0.1.0-alpha.1 <span>(merge commits not listed)</span></summary>
+<ol><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/6df50fe" rel="noopener"><code>6df50fe</code></a> <span>docs: clarify 26.x support is 26.3 only</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/f0c2c14" rel="noopener"><code>f0c2c14</code></a> <span>26.x: compile against 26.3 and run earlier 26.x; server smokes pass</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/701604e" rel="noopener"><code>701604e</code></a> <span>26.x: native client support on 26.1–26.2; docs for 26.3-only compat</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/f1341d8" rel="noopener"><code>f1341d8</code></a> <span>26.x: refuse Fabric/NeoForge below 26.3; ship all 26.x zips</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/a79e490" rel="noopener"><code>a79e490</code></a> <span>API expansion stage 1: events, block entities and interactions</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/c5d0da4" rel="noopener"><code>c5d0da4</code></a> <span>docs: rewrite README for the current public-facing main branch</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/623d060" rel="noopener"><code>623d060</code></a> <span>docs: drop private-alpha wording and correct package version lists</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/54a9a58" rel="noopener"><code>54a9a58</code></a> <span>API expansion stage 2: menus, screens and HUD</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/fa339de" rel="noopener"><code>fa339de</code></a> <span>API expansion stage 3: tools, armour, sounds, particles, effects and keys</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/75f7f80" rel="noopener"><code>75f7f80</code></a> <span>API: custom particle types, Controls key bindings, 26.x player-only sounds</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/0c2851c" rel="noopener"><code>0c2851c</code></a> <span>Add Starloom showcase: Java and Python twins of stages 1-3</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/a9a32cc" rel="noopener"><code>a9a32cc</code></a> <span>API: custom entities, spawn eggs, simple AI and example mites</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/4ebbe50" rel="noopener"><code>4ebbe50</code></a> <span>API expansion stage 5: saved data, config screen and config sync</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/3da0371" rel="noopener"><code>3da0371</code></a> <span>API expansion stage 4 limits: custom models, AI, biomes and aimed throws</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/ea34e28" rel="noopener"><code>ea34e28</code></a> <span>Stage 6: data, worldgen, enchantments, rendering and cross-mod APIs</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/dea3368" rel="noopener"><code>dea3368</code></a> <span>1.20.1: enchantment tags, exact enchantment weights, distinct item art</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/fa1ed9e" rel="noopener"><code>fa1ed9e</code></a> <span>Starloom: showcase every Keystone API area (stages 1-6), fix 1.21.1 recipes</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/27847c3" rel="noopener"><code>27847c3</code></a> <span>Fix Tester findings: package build, enchantability, smokes, docs</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/ef22f5b" rel="noopener"><code>ef22f5b</code></a> <span>Fix Tester round-2 findings: remote-join smokes, timing races, sweeping alias, stage6 chunk and permission, leftovers</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/c7e8202" rel="noopener"><code>c7e8202</code></a> <span>docs: describe the API update as unreleased, fix API.md enchantment list, add sweeping alias, Worldgen.place, installer example flags and package check</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/0f57370" rel="noopener"><code>0f57370</code></a> <span>site: add the Keystone website source (site/poc c5b3775) to this branch</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/d701f55" rel="noopener"><code>d701f55</code></a> <span>site: update for the current docs and redesign the roadmap as stage-grouped cards</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/8476625" rel="noopener"><code>8476625</code></a> <span>Select Keystone's own Mixin service so 26.x boots under Prism</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/41b6696" rel="noopener"><code>41b6696</code></a> <span>Converter: count bundled Fabric API jars and runtime interface injection</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/a7f0b1c" rel="noopener"><code>a7f0b1c</code></a> <span>docs: add Java and Python API guides for the Stage 1-6 API update</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/efc407a" rel="noopener"><code>efc407a</code></a> <span>Local crash reports: opt-in local capture with in-game export button</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/bd3b1a9" rel="noopener"><code>bd3b1a9</code></a> <span>Add Minecraft 26.4 support to the 26.x adapter and packaging</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/1def02f" rel="noopener"><code>1def02f</code></a> <span>Keystone settings screen: privacy &amp; diagnostics, compatibility cache, mods &amp; info</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/caef98f" rel="noopener"><code>caef98f</code></a> <span>Add Minecraft 26.4.1 support alongside 26.4</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/7379288" rel="noopener"><code>7379288</code></a> <span>26.4/26.4.1: render the Keystone Settings screen via the single-argument extractRenderState</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/8224c88" rel="noopener"><code>8224c88</code></a> <span>site: regenerate pages after merging the settings screen and 26.4/26.4.1 docs</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/commit/2253266" rel="noopener"><code>2253266</code></a> <span>QA polish F1-F4: wrapped settings hover text on 1.20.1/1.21.1, 26.4/26.4.1 in version lists, blocked-mod wording, installer default 26.4.1</span></li></ol>
+<p class="note-p"><a href="https://github.com/Oscarletics/Keystone-Loader/compare/v0.1.0-alpha.1...v0.1.0-alpha.2" rel="noopener">Compare v0.1.0-alpha.1...v0.1.0-alpha.2 on GitHub</a></p></details>
+</div></div></section><section class="s" id="downloads"><div class="wrap reveal">
+<h2 class="title" id="downloads-h">Downloads</h2>
+<p class="sub">7 files are attached to v0.1.0-alpha.2 on GitHub. For step-by-step install instructions, see the <a href="../../downloads.html">downloads page</a>.</p>
+<ul class="rel-assets"><li><a href="https://github.com/Oscarletics/Keystone-Loader/releases/download/v0.1.0-alpha.2/Keystone-Installer-0.1.0-SNAPSHOT.exe" rel="noopener"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><code>Keystone-Installer-0.1.0-SNAPSHOT.exe</code></a><span>19.3 MB</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/releases/download/v0.1.0-alpha.2/keystone-installer-0.1.0-SNAPSHOT.jar" rel="noopener"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><code>keystone-installer-0.1.0-SNAPSHOT.jar</code></a><span>8.5 MB</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/releases/download/v0.1.0-alpha.2/Keystone-v0.1.0-alpha.2-core-jars.zip" rel="noopener"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><code>Keystone-v0.1.0-alpha.2-core-jars.zip</code></a><span>4.9 MB</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/releases/download/v0.1.0-alpha.2/Keystone-v0.1.0-alpha.2-examples.zip" rel="noopener"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><code>Keystone-v0.1.0-alpha.2-examples.zip</code></a><span>149 KB</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/releases/download/v0.1.0-alpha.2/Keystone-v0.1.0-alpha.2-prism-packs.zip" rel="noopener"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><code>Keystone-v0.1.0-alpha.2-prism-packs.zip</code></a><span>89.4 MB</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/releases/download/v0.1.0-alpha.2/Keystone-v0.1.0-alpha.2-server-packs.zip" rel="noopener"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><code>Keystone-v0.1.0-alpha.2-server-packs.zip</code></a><span>77.5 MB</span></li><li><a href="https://github.com/Oscarletics/Keystone-Loader/releases/download/v0.1.0-alpha.2/SHA256SUMS.txt" rel="noopener"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><code>SHA256SUMS.txt</code></a><span>628 B</span></li></ul>
+<div class="cta"><a class="btn ghost" href="https://github.com/Oscarletics/Keystone-Loader/releases/tag/v0.1.0-alpha.2" rel="noopener"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg> v0.1.0-alpha.2 on GitHub</a></div>
+</div></section><section class="s rel-pager-s"><div class="wrap"><nav class="pager" aria-label="Other releases">
+<a href="../v0.1.0-alpha.1/"><small>&larr; Older release</small>First alpha<br><code>v0.1.0-alpha.1</code></a>
+<a class="next" href="../"><small>All releases &rarr;</small>Releases</a>
+</nav>
+<nav class="related" aria-label="Related topics"><p class="related-h">Related topics</p><ul><li><a href="../../releases/">All releases <span aria-hidden="true">&rarr;</span></a></li><li><a href="../../downloads.html">Downloads <span aria-hidden="true">&rarr;</span></a></li><li><a href="../../roadmap.html">Roadmap <span aria-hidden="true">&rarr;</span></a></li><li><a href="../../docs/compat.html">Compatibility <span aria-hidden="true">&rarr;</span></a></li></ul></nav>
+</div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="../../index.html"><span class="brand-mark symbol" aria-hidden="true"><img class="brand-img light" src="../../assets/brand/keystone-symbol.svg" width="30" height="30" alt=""><img class="brand-img dark" src="../../assets/brand/keystone-symbol-dark.svg" width="30" height="30" alt=""></span><span>Keystone</span></a>
+        <p>A Minecraft mod loader written from scratch. Native mods run unchanged on every supported version; many Fabric, NeoForge and Forge mods load in a compatibility mode.</p>
+      </div>
+      <div><h4>Project</h4><ul>
+        <li><a href="../../features.html">Features</a></li><li><a href="../../downloads.html">Downloads</a></li><li><a href="../../releases/">Releases</a></li>
+        <li><a href="../../roadmap.html">Roadmap</a></li><li><a href="../../about.html">About</a></li></ul></div>
+      <div><h4>Docs</h4><ul>
+        <li><a href="../../docs/players.html">Player guide</a></li><li><a href="../../docs/first-mod.html">Your first mod</a></li>
+        <li><a href="../../docs/api.html">Keystone API</a></li><li><a href="../../docs/compat.html">Compatibility</a></li>
+        <li><a href="../../docs/faq.html">FAQ &amp; troubleshooting</a></li></ul></div>
+      <div><h4>Source</h4><ul>
+        <li><a href="https://github.com/Oscarletics/Keystone-Loader" rel="noopener">Repository</a></li>
+        <li><a href="https://github.com/Oscarletics/Keystone-Loader/releases" rel="noopener">Releases on GitHub</a></li>
+        <li><a href="https://github.com/Oscarletics/Keystone-Loader/blob/main/LICENSE" rel="noopener">LGPL-3.0 licence</a></li></ul></div>
+    </div>
+    <div class="legal">
+      <p>Keystone is licensed under the GNU LGPL v3.0. Developed by Oscar (Oscarletics) with Grok Bot. Minecraft is not affiliated with this project; Keystone never redistributes Minecraft code, mappings or third-party mods.</p>
+      <p>Content from the Keystone repository docs (v0.1.0-alpha.2, 20 Dec 2026)</p>
+    </div>
+  </div>
+</footer>
+<div class="search-modal" id="search" hidden role="dialog" aria-modal="true" aria-label="Search the docs">
+  <div class="search-box">
+    <div class="search-input"><svg class="i " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input id="q" type="search" placeholder="Search the docs: install, Sodium, Python, config…" autocomplete="off" spellcheck="false" aria-label="Search query"><kbd>Esc</kbd></div>
+    <div class="search-results" id="results" aria-live="polite"></div>
+  </div>
+</div>
+<script>window.KS_ROOT="../../"</script>
+<script src="../../assets/js/search-index.js" defer></script>
+<script src="../../assets/js/site.js" defer></script>
+</body>
+</html>
